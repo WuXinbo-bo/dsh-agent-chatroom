@@ -1,0 +1,7 @@
+/* These components inherited their base styles from the Meta-Code app shell.
+   The build selects their rules and scopes them to this plugin. */
+@import '../../vendor/metacode/src/styles.css';
+@import '../../vendor/metacode/src/design/conversation.css';
+
+/* Long native workspace paths yield space to the status label. */
+.dsh-multichat .command-preview-meta > span { flex: 0 0 auto; white-space: nowrap; }

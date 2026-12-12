@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@deepseek-ai/*/client": ["app/node_modules/@deepseek-ai/*/lib/types/client/index.d.ts"],
+      "@deepseek-ai/*/types": ["app/node_modules/@deepseek-ai/*/lib/types/types.d.ts"],
+      "@deepseek-ai/*": ["app/node_modules/@deepseek-ai/*", "node_modules/@deepseek-ai/*"]
+    }
+  },
+  "include": ["extensions/dsh-multichat/src", "extensions/dsh-multichat/tests"]
+}

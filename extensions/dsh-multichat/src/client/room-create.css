@@ -1,0 +1,23 @@
+.dsh-multichat.room-create-dialog { width:min(490px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:0; border:1px solid var(--mc-line); border-radius:16px; color:var(--mc-text); background:var(--mc-surface); box-shadow:0 20px 64px #0003; }
+.dsh-multichat.room-create-dialog::backdrop { background:#0005; }
+.room-create-dialog form { display:flex; flex-direction:column; max-height:inherit; }
+.room-create-dialog header,.room-create-dialog footer { display:flex; align-items:center; gap:12px; padding:16px 20px; }
+.room-create-dialog header h2 { margin:0; font-size:17px; font-weight:600; }
+.room-create-icon { display:grid; place-items:center; width:36px; height:36px; border-radius:10px; background:var(--mc-surface-subtle); }
+.room-create-close { margin-inline-start:auto; display:grid; place-items:center; }
+.room-create-body { display:grid; gap:14px; min-height:0; padding:0 20px 16px; overflow:auto; }
+.room-create-body p { margin:0; font-size:13px; }
+.room-create-field { display:grid; gap:5px; font-size:13px; }
+.room-create-dialog :is(input,select) { min-width:0; min-height:34px; padding:5px 8px; border:1px solid var(--mc-line); border-radius:7px; color:var(--mc-text); background:var(--mc-surface); font-size:13px; }
+.room-create-workspace { display:flex; align-items:center; gap:7px; font-size:13px; color:var(--mc-text-secondary); }
+.room-create-dialog fieldset { min-width:0; margin:0; padding:8px; border:1px solid var(--mc-line); border-radius:9px; }
+.room-create-dialog legend { padding:0 4px; font-size:12px; }
+.room-create-dialog .dsh-multichat-invite-row { display:flex; gap:6px; align-items:center; margin:4px 0; }
+.room-create-dialog .dsh-multichat-invite-row input { flex:1; }
+.room-create-dialog .dsh-multichat-invite-row select { max-width:35%; }
+.room-create-member-icon { flex:none; display:grid; place-items:center; width:24px; height:24px; background:var(--mc-surface-subtle); border-radius:7px; color:var(--mc-text-secondary); }
+.room-create-dialog .dsh-multichat-invite-add { display:flex; align-items:center; gap:5px; font-size:12px; }
+.room-create-dialog fieldset small,.room-create-note { color:var(--mc-text-secondary); }
+.room-create-error { color:var(--mc-danger); overflow-wrap:anywhere; }
+.room-create-dialog footer { justify-content:flex-end; border-top:1px solid var(--mc-line); }
+.room-create-dialog footer button { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:34px; padding-inline:12px; }

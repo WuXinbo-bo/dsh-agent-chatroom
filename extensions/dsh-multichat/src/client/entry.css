@@ -1,0 +1,21 @@
+.dsh-multichat { --mc-text:CanvasText; --mc-text-secondary:color-mix(in srgb,CanvasText 66%,Canvas); --mc-text-tertiary:color-mix(in srgb,CanvasText 48%,Canvas); --mc-surface:Canvas; --mc-surface-subtle:color-mix(in srgb,CanvasText 4%,Canvas); --mc-line:color-mix(in srgb,CanvasText 13%,Canvas); --mc-hover:color-mix(in srgb,CanvasText 6%,Canvas); --mc-selected:color-mix(in srgb,CanvasText 9%,Canvas); --mc-accent:#3b6eaf; --mc-danger:#b94336; --mc-border:var(--mc-line); --mc-bg:var(--mc-surface); font-family:inherit; color:var(--mc-text); color-scheme:inherit; }
+.dsh-multichat *, .dsh-multichat *::before,.dsh-multichat *::after {box-sizing:border-box;}
+:where(.dsh-multichat) :where(button,input,textarea,select) {font:inherit;}
+:where(.dsh-multichat) :where(button) {cursor:pointer;color:inherit;background:transparent;border:0;border-radius:6px;padding:6px;}
+:where(.dsh-multichat) :where(button:hover) {background:var(--mc-hover);}
+:where(.dsh-multichat) :where(button:disabled) {opacity:.5;cursor:default;}
+.dsh-multichat :focus-visible {outline:2px solid var(--mc-accent);outline-offset:2px;}
+.dsh-multichat .primary {background:var(--mc-text);color:var(--mc-surface);padding:8px 14px;}
+.dsh-multichat .dsh-multichat-spin {animation:dsh-multichat-spin 1s linear infinite;}
+@keyframes dsh-multichat-spin {to {transform:rotate(360deg);}}
+.dsh-multichat.dsh-multichat-mode {display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:20px;color:var(--dsw-alias-label-secondary,var(--mc-text-secondary));}
+.dsh-multichat .dsh-multichat-mode-kind {display:inline-flex;align-items:center;gap:5px;color:var(--dsw-alias-label-tertiary,var(--mc-text-tertiary));}
+.dsh-multichat .dsh-multichat-mode-members {color:var(--dsw-alias-label-tertiary,var(--mc-text-tertiary));}
+.dsh-multichat.dsh-multichat-mode button {display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border:1px solid var(--mc-line);border-radius:999px;font-size:12px;line-height:18px;color:inherit;background:transparent;}
+.dsh-multichat.dsh-multichat-mode button:hover:not(:disabled) {background:var(--mc-hover);}
+.dsh-multichat .dsh-multichat-mode-error {color:var(--mc-danger);}
+.dsh-multichat.dsh-multichat-loading {display:flex;align-items:center;justify-content:center;gap:8px;padding:32px;font-size:13px;color:var(--mc-text-secondary);}
+.dsh-multichat-native-link {display:flex;align-items:center;font-size:12px;}
+.dsh-multichat-native-link button {display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
+.dsh-multichat-native-link [role=alert] {color:var(--mc-danger);max-width:180px;overflow:hidden;}
+header:has(.dsh-multichat-native-link) [data-conversation-tabs] [data-multichat-hidden-tab] { display:none !important; }

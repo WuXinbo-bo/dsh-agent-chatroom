@@ -1,0 +1,27 @@
+# Live profiles contain credentials, conversations, databases and local patches.
+/data/
+/cache/
+/logs/
+/downloads/
+/runtime/
+/workspace/
+/env.sh
+**/node_modules/
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+**/dist/
+**/coverage/
+**/test-results/
+**/playwright-report/
+*.log
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tgz

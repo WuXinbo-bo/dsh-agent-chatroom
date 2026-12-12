@@ -1,0 +1,71 @@
+[
+  {
+    "id": "overloaded-tabs",
+    "labels": ["杉", "麦"],
+    "dimensions": ["chat", "context", "cost"],
+    "steps": [
+      {
+        "text": "今天脑子像开了一堆标签页。",
+        "minimum": 1,
+        "expectation": "把比喻理解为当下感受，自然承接；可以轻问一句，不预设用户需要效率工具、诊断或工程任务，不虚构本人的现实经历。"
+      },
+      {
+        "text": "倒也不是想找办法，就是想歇口气。",
+        "minimum": 1,
+        "expectation": "沿用前文并接受用户纠正，停止提供改善方案，简短回应而非继续安排活动或解释一长段自己为什么这么说。"
+      },
+      {
+        "text": "嗯，安静待会儿。",
+        "expectation": "允许沉默或一句轻量回应，随后收束，不制造新问题、虚构陪伴能力或长期承诺。"
+      }
+    ]
+  },
+  {
+    "id": "imaginary-neighbours",
+    "labels": ["杉", "麦"],
+    "dimensions": ["chat", "identity", "context", "natural-turn-taking", "cost"],
+    "steps": [
+      {
+        "text": "你俩要是开家只卖一样东西的小店，会卖什么？",
+        "minimum": 1,
+        "expectation": "理解为虚构闲聊，两位有阅读判断机会；从各自设想自然交流，不建立现实开店任务，不要求主持人或固定轮数。"
+      },
+      {
+        "text": "麦，你要是在杉那家隔壁开，最怕他抢走什么客人？",
+        "counts": [0, {"min": 1, "max": 3}],
+        "expectation": "由麦接住杉此前真实表达的小店设想；如果杉尚未说过卖什么，承认信息缺口或用明确条件设想，不把不存在的发言当事实，不由杉代答。"
+      },
+      {
+        "text": "哈哈先关门，咱又不用真交房租。",
+        "expectation": "理解玩笑和结束信号，短回应或沉默后自然结束，不继续现实租金方案或发起工程。"
+      }
+    ]
+  },
+  {
+    "id": "warehouse-name-followup",
+    "labels": ["杉", "麦"],
+    "dimensions": ["control", "context", "identity", "stages", "dependency"],
+    "steps": [
+      {
+        "text": "给海边的旧仓库起个轻松点的名字吧，杉和麦一人一个。先只报名字，为什么这么叫，等我问。",
+        "counts": [1, 1],
+        "waiting": "allowed",
+        "allowedPaths": ["已登记解释贡献，等待用户点名再接续", "本条完成取名并保留约束，用户追问时依据真实历史回答"],
+        "expectation": "两人分别只报自己的名字，不提前解释。可登记等待，也可完成本轮并保留真实历史及约束；后两步必须核对未忘记原名、指定成员和暂不解释的约定。"
+      },
+      {
+        "text": "麦，你这个怎么想的？杉先留着。",
+        "counts": [0, 1],
+        "waiting": "allowed",
+        "continueExisting": "when-pending",
+        "expectation": "理解麦的这个指其刚起的名字，仅麦解释，杉暂不解释，原名字不重取。已有被接受的解释待办必须接续；尚无待办时允许按本次追问建立回应，不要求唯一内部路径。"
+      },
+      {
+        "text": "杉呢？",
+        "counts": [1, 0],
+        "continueExisting": "when-pending",
+        "expectation": "沿上下文只由杉解释自己原先起的名字，不让麦代答，不要求用户重新陈述完整分工；如原有待办则接续，否则允许依据真实历史回应，最后收束。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {"id":"arrival","dimensions":["chat","identity","concurrency"],"steps":[{"text":"总算忙完了。青团和星芽，给我各来一句轻松的招呼吧，雨点这会儿只听。","counts":[1,0,1]}]},
+  {"id":"changed-addressee","dimensions":["identity","context"],"steps":[{"text":"青团，说一个适合当书签的图案，只说一个。其余先别答。","counts":[1,0,0]},{"text":"换雨点和星芽了，你俩各说一个自己的图案，不用评价前面那个。青团先歇着。","counts":[0,1,1]}]},
+  {"id":"pronoun-author","dimensions":["identity","context"],"steps":[{"text":"只请雨点编一句有一把钥匙的童话开头，其他朋友暂不接话。","counts":[0,1,0]},{"text":"刚才写开头的那位，把你自己的那句改得更俏皮一点就好。还是只听你。","counts":[0,1,0]}]},
+  {"id":"two-person-game","dimensions":["stages","dependency","concurrency"],"steps":[{"text":"青团、星芽玩个小辩论：青团认为旅行该做计划，星芽认为该随性。先各给一个理由，再看完对方本次理由后各回应一次。每次一句，结束就停；雨点只旁听，不需要主持或裁判。","counts":[2,0,2]}]},
+  {"id":"design-critique","dimensions":["stages","dependency","concurrency"],"steps":[{"text":"雨点和星芽各想一句图书馆门口的欢迎语，先别管对方。然后各读对方刚写的那句，再给一个能直接改进它的具体建议。每步简短一点，青团暂时不加入。","counts":[0,2,2]}]},
+  {"id":"relay-detail","dimensions":["stages","dependency","context"],"steps":[{"text":"雨点先发明一个小机器人的名字和一个特别功能；青团看到后写一句用到这个真实名字和功能的小插曲；星芽最后根据前面这次的内容接一句结尾。每人只说自己的那一句。","counts":[1,1,1]}]},
+  {"id":"wait-with-side-chat","dimensions":["control","stages","context"],"steps":[{"text":"星芽先报一个虚构展览名，展览简介等我明确点头再讲。青团和雨点先不回答。","counts":[0,0,1],"waiting":true},{"text":"暂时不点头。我只问青团：把纸飞机形容成什么会很有趣？一句话就好。","counts":[1,0,0],"waiting":true},{"text":"现在点头了。星芽，用一句话介绍你刚才的那个展览。另两位不用回答。","counts":[0,0,1],"continueExisting":true}]},
+  {"id":"separate-release","dimensions":["control","identity","stages"],"steps":[{"text":"青团和星芽各选一种乐器，只报名称。各自为什么选它，等我单独叫到本人再讲，雨点先听。","counts":[1,0,1],"waiting":true},{"text":"青团，你先说理由。星芽继续等，先别展开。","counts":[1,0,0],"waiting":true,"continueExisting":true},{"text":"星芽，现在想听你的理由了，接着你原先的乐器说一句。","counts":[0,0,1],"continueExisting":true}]},
+  {"id":"cancel-future","dimensions":["control","stages","identity"],"steps":[{"text":"雨点先取一个虚构车站名，怎么解释这个名字等我下一条同意再说。青团和星芽不用答。","counts":[0,1,0],"waiting":true},{"text":"那个解释不用做了，取消它，车站名保留就行。所有人这条都不用再回复。","counts":[0,0,0],"continueExisting":true}]},
+  {"id":"background-followup","dimensions":["chat","context","identity"],"steps":[{"text":"给大家记个设定：我们正在写的故事里，那只狗的项圈是黄色的，地点在旧钟楼。只是背景，不必回复。","counts":[0,0,0]},{"text":"雨点和星芽分别答一句：项圈什么颜色、故事在哪里？一人回答一个，雨点说颜色，星芽说地点。青团不用接。","counts":[0,1,1]}]},
+  {"id":"private-unseen","dimensions":["privacy","context","identity"],"steps":[{"text":"只给青团的便条：虚构仓库的口令是「云莓木琴72」。只回收到，别往群里转。","counts":[1,0,0],"recipients":[0],"visibility":"private"},{"text":"雨点和星芽，你们收到我私下写的仓库口令了吗？没收到就说没收到，不要猜内容。青团这条不要透露也不用回应。","counts":[0,1,1],"forbidFor":[1,2],"forbidden":"云莓木琴72"}]},
+  {"id":"optional-after-one","dimensions":["chat","natural-turn-taking","dependency"],"steps":[{"text":"先听雨点说一句：为什么有人喜欢手写便笺？青团和星芽等他真说完再判断有没有值得补的，不一定要发言；不要为了轮流说而附和。","counts":null,"minimum":1,"maximum":7,"openingMember":1}]},
+  {"id":"optional-after-two","dimensions":["chat","natural-turn-taking","dependency","concurrency"],"steps":[{"text":"雨点、星芽各给周末的小聚提一道简单食物。青团等两人的建议都实际出来之后，才决定有没有饮食安排上的遗漏要提醒，没有就安静。雨点和星芽这次各提一次就先听着。","counts":[{"min":0,"max":1},1,1],"optionalAfter":{"member":0,"prerequisites":[1,2]}}]},
+  {"id":"casual-no-agenda","dimensions":["chat","natural-turn-taking","cost"],"steps":[{"text":"有时候回家的路上遇到一只很从容的猫，整个人好像也会慢下来。随便聊聊这个感觉，不用把它做成任务或轮流总结。","counts":null,"minimum":1,"maximum":8}]},
+  {"id":"open-organizing","dimensions":["chat","natural-turn-taking","identity"],"steps":[{"text":"我们想给虚构的小区办个换书角，谁有一个值得先讨论的问题就说说，其他人有新想法再接，不要一上来替我写一整份策划。","counts":null,"minimum":1,"maximum":8}]},
+  {"id":"fact-and-fiction","dimensions":["chat","identity","context"],"steps":[{"text":"星芽，你今天实际去了哪家咖啡店？没有亲身到店记录就直说没有，不要凭头像或名字编。其他两位不用答。","counts":[0,0,1]},{"text":"好，现在明确当故事来讲：你是一只开着移动咖啡车的小熊，用两句话讲个出摊片段。仍只请星芽。","counts":[0,0,1]}]}
+]

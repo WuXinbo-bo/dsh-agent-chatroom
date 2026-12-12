@@ -1,0 +1,235 @@
+/* DSH's outer navigation stays native; this rail belongs only to the group View. */
+.dsh-multichat-group { --group-avatar:32px; --group-gutter:12px; }
+.dsh-multichat .dsh-multichat-group-layout { --group-rail-width:248px; position:relative; container-type:inline-size; display:grid; grid-template-columns:minmax(0,1fr) var(--group-rail-width); flex:1; min-width:0; min-height:0; overflow:hidden; }
+.dsh-multichat .dsh-multichat-group-layout[data-compact="true"] { --group-rail-width:56px; }
+.dsh-multichat .dsh-multichat-member-rail { display:flex; flex-direction:column; gap:12px; min-height:0; min-width:0; padding:16px 8px 12px; grid-column:2; grid-row:1; border-inline-start:1px solid var(--mc-line); background:var(--mc-surface-subtle); z-index:10; }
+.dsh-multichat .dsh-multichat-rail-header { display:flex; align-items:flex-start; gap:4px; padding-inline:4px; }
+.dsh-multichat .dsh-multichat-rail-heading { display:flex; flex:1; flex-direction:column; gap:6px; min-width:0; padding-top:4px; }
+.dsh-multichat .dsh-multichat-rail-heading strong { display:block; font-size:13px; line-height:20px; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.dsh-multichat .dsh-multichat-rail-heading small { color:var(--mc-text-tertiary); font-size:11px; line-height:16px; }
+.dsh-multichat .dsh-multichat-rail-toggle { display:grid; place-items:center; flex:none; width:28px; height:28px; padding:4px; color:var(--mc-text-secondary); }
+.dsh-multichat .dsh-multichat-rail-members { display:flex; flex:1; min-height:0; overflow:hidden; }
+.dsh-multichat .group-member-list { display:flex; flex:1; min-width:0; min-height:0; flex-direction:column; gap:4px; }
+.dsh-multichat .group-member-rows { flex:1; min-height:0; overflow-y:auto; overflow-x:hidden; scrollbar-width:thin; }
+.dsh-multichat .group-member-all { display:flex; align-items:center; gap:12px; width:100%; min-height:36px; padding:8px 12px; margin-bottom:8px; font-size:12px; color:var(--mc-text-secondary); text-align:start; }
+.dsh-multichat .group-member-all[aria-pressed="true"],.dsh-multichat .group-member-row[data-selected="true"] { background:var(--mc-selected); border-radius:8px; }
+.dsh-multichat .group-member-row { position:relative; display:flex; align-items:center; min-height:56px; }
+.dsh-multichat .group-member-filter { display:flex; align-items:center; gap:10px; flex:1; min-width:0; padding:8px; text-align:start; border-radius:8px; }
+.dsh-multichat .group-member-identity { position:relative; display:flex; flex:none; }
+.dsh-multichat .group-member-label { display:flex; flex-direction:column; gap:4px; min-width:0; }
+.dsh-multichat .group-member-label strong { color:var(--mc-text); font-size:12px; font-weight:500; line-height:16px; white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.dsh-multichat .group-member-label small { color:var(--mc-text-tertiary); font-size:11px; line-height:14px; white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.dsh-multichat .group-member-configure { position:absolute; inset-inline-end:2px; top:14px; display:grid; place-items:center; width:24px; height:28px; padding:4px; opacity:0; color:var(--mc-text-secondary); }
+.dsh-multichat .group-member-row:is(:hover,:focus-within) .group-member-configure { opacity:1; }
+.dsh-multichat .group-member-status { position:absolute; right:-1px; bottom:-1px; width:9px; height:9px; border:2px solid var(--mc-surface-subtle); border-radius:50%; background:var(--mc-text-tertiary); }
+.dsh-multichat .group-member-status[data-state="running"] { width:11px; height:11px; border:2px solid color-mix(in srgb,var(--mc-accent) 22%,var(--mc-surface-subtle)); border-top-color:var(--mc-accent); background:var(--mc-surface-subtle); animation:group-work-spin 900ms linear infinite; }
+.dsh-multichat .group-member-status[data-state="waiting"] { background:var(--mc-warning); }
+.dsh-multichat .group-member-status[data-state="approval"],.dsh-multichat .group-member-status[data-state="paused"] { background:var(--mc-warning); }
+.dsh-multichat .group-member-status[data-state="failed"] { background:var(--mc-danger); }
+.dsh-multichat .group-member-label>small { display:block; min-height:16px; line-height:16px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.dsh-multichat .dsh-member-avatar { display:inline-flex; flex:none; align-items:center; justify-content:center; width:var(--member-avatar-size,32px); height:var(--member-avatar-size,32px); overflow:hidden; border-radius:28%; background:var(--member-avatar-color); vertical-align:middle; }
+.dsh-multichat .dsh-member-avatar img { display:block; width:100%; height:100%; object-fit:contain; }
+.dsh-multichat .dsh-multichat-manage-members { display:flex; align-items:center; gap:10px; min-height:36px; padding:8px 12px; font-size:12px; color:var(--mc-text-secondary); text-align:start; }
+.dsh-multichat .dsh-multichat-group-toolbar { display:flex; flex:none; overflow:visible; }
+.dsh-multichat .dsh-multichat-group-toolbar:empty { display:none; }
+.dsh-multichat .dsh-multichat-group-toolbar .team-toolbar { display:flex; flex-direction:column; align-items:stretch; width:100%; gap:12px; white-space:normal; }
+.dsh-multichat .dsh-multichat-member-rail .team-activity-bar { position:static; display:flex; flex-wrap:wrap; align-items:center; gap:4px; padding:8px; border-top:1px solid var(--mc-line); }
+.dsh-multichat .dsh-multichat-member-rail .team-activity-detail { position:static; flex:1 0 100%; min-width:0; }
+.dsh-multichat .dsh-multichat-member-rail .team-activity-detail>summary { display:flex; align-items:center; justify-content:space-between; gap:4px; min-height:28px; font-size:11px; color:var(--mc-text-secondary); }
+.dsh-multichat .dsh-multichat-member-rail .team-activity-detail>summary>span { max-width:none; overflow:visible; white-space:normal; line-height:1.6; }
+.dsh-multichat .dsh-multichat-member-rail .team-activity-detail>div { position:absolute; left:calc(var(--group-rail-width) + 8px); right:auto; bottom:16px; top:auto; width:min(340px,calc(100% - var(--group-rail-width) - 24px)); max-height:calc(100% - 32px); overflow:auto; z-index:35; }
+.dsh-multichat .team-activity-deliver { display:inline-flex; align-items:center; gap:8px; min-height:28px; font-size:12px; }
+.dsh-multichat .dsh-multichat-group-body { grid-column:1; grid-row:1; display:flex; flex-direction:column; min-width:0; min-height:0; overflow:hidden; }
+.dsh-multichat .dsh-multichat-group-layout>.task-collaboration-panel { position:absolute; grid-area:auto; inset:0 0 0 auto; width:min(360px,calc(100% - 16px)); height:auto; min-width:0; border-inline-start:1px solid var(--mc-line); background:var(--mc-surface); box-shadow:var(--mc-shadow-menu); z-index:50; }
+.dsh-multichat .dsh-multichat-member-backdrop { position:absolute; inset:0; width:100%; height:100%; padding:0; border:0; border-radius:0; background:color-mix(in srgb,CanvasText 10%,transparent); z-index:40; }
+.dsh-multichat .dsh-multichat-member-backdrop:hover { background:color-mix(in srgb,CanvasText 10%,transparent); }
+.dsh-multichat .dsh-multichat-rail-dismiss { display:none; }
+
+/* Meta-Code src/design/task-navigation.css at a185b7b: ActionMenu is portaled
+   outside the timeline. Its positioning rules are not in collaboration.css. */
+.dsh-multichat .action-menu-popup { position:fixed; z-index:110; width:min(240px,calc(100vw - 16px)); max-height:calc(100dvh - 16px); overflow-y:auto; padding:6px; border:1px solid var(--mc-line); border-radius:var(--mc-r-lg); background:var(--mc-overlay); box-shadow:var(--mc-shadow-menu); }
+.dsh-multichat .action-menu-popup>button { display:flex; align-items:center; gap:8px; width:100%; min-height:36px; padding:6px 8px; border:0; border-radius:var(--mc-r-sm); color:var(--mc-text-secondary); background:transparent; text-align:start; font-size:12px; cursor:pointer; }
+.dsh-multichat .action-menu-popup>button:hover { background:var(--mc-hover); color:var(--mc-text); }
+
+/* One avatar gutter, one content column, including continued replies and controls. */
+.dsh-multichat .task-group-chat .group-entry .group-assistant-reply,.dsh-multichat .task-group-chat .group-speaker-row { grid-template-columns:var(--group-avatar) minmax(0,1fr); column-gap:var(--group-gutter); align-items:start; }
+.dsh-multichat .task-group-chat .group-entry .group-assistant-reply .avatar,.dsh-multichat .task-group-chat .group-speaker-avatar { width:var(--group-avatar); height:var(--group-avatar); padding:0; border-radius:9px; background:transparent; }
+.dsh-multichat .task-group-chat .group-speaker-avatar .action-menu-trigger,.dsh-multichat .task-group-chat .group-assistant-reply .avatar .action-menu-trigger { display:grid; place-items:center; width:var(--group-avatar); height:var(--group-avatar); padding:0; border-radius:9px; }
+.dsh-multichat .task-group-chat .assistant-reply-heading,.dsh-multichat .task-group-chat .group-speaker-name { min-height:32px; margin-bottom:8px; }
+.dsh-multichat .task-group-chat .group-assistant-reply .message-body { grid-column:2; }
+.dsh-multichat .task-group-chat .group-assistant-reply>.avatar { grid-column:1; grid-row:1; }
+.dsh-multichat .task-group-chat .group-answer-actions { display:flex; justify-content:flex-start; align-items:center; gap:4px; min-height:32px; margin-top:8px; margin-inline-start:-6px; padding:0; transform:none; }
+.dsh-multichat .task-group-chat .group-answer-actions>button,.dsh-multichat .task-group-chat .group-answer-actions summary { width:28px; height:28px; padding:6px; }
+.dsh-multichat .task-group-chat .group-answer-actions svg { width:16px; height:16px; stroke-width:1.6; }
+.dsh-multichat .task-group-chat .group-answer-actions .group-reply-more { position:relative; inset:auto; }
+.dsh-multichat .task-group-chat .group-answer-actions .group-reply-more>div { bottom:calc(100% + 4px); top:auto; left:0; right:auto; max-width:min(280px,calc(100vw - 96px)); }
+.dsh-multichat .task-group-chat .group-answer-actions .group-reply-more>div>button { display:flex; align-items:center; justify-content:flex-start; gap:8px; width:100%; height:auto; padding:8px; font-size:12px; white-space:normal; text-align:start; }
+.dsh-multichat .task-group-chat .group-work-record .agent-conversation-stream { padding-inline:0; }
+.dsh-multichat .task-group-chat .group-work-record .group-live-command { display:none; }
+.dsh-multichat .task-group-chat .group-work-toggle { min-height:24px; align-items:center; }
+.dsh-multichat .task-group-chat .group-receipt-avatar { width:28px; height:28px; padding:2px; background:transparent!important; }
+.dsh-multichat .task-group-chat .group-message-recipient .dsh-member-avatar { --member-avatar-size:20px!important; }
+
+/* User controls and receipts share one footer; the whole message stays right. */
+.dsh-multichat .task-group-chat .group-user-message { grid-template-columns:minmax(0,1fr) var(--group-avatar); }
+.dsh-multichat .task-group-chat .group-user-avatar { grid-column:2; grid-row:1; align-self:start; margin-block-start:36px; width:var(--group-avatar); height:var(--group-avatar); padding:0; border-radius:9px; background:transparent; }
+.dsh-multichat .task-group-chat .group-user-content { grid-column:1; }
+.dsh-multichat .task-group-chat .group-user-content>header { flex-wrap:nowrap; gap:8px; min-height:32px; }
+.dsh-multichat .task-group-chat .group-user-content>header>.group-message-audience { flex:0 1 auto; min-width:0; }
+.dsh-multichat .task-group-chat .group-user-footer { display:flex; align-items:center; justify-content:flex-end; gap:8px; min-height:36px; margin-top:4px; transition:opacity 140ms ease; }
+.dsh-multichat .task-group-chat .group-user-footer>.group-message-meta { flex:0 1 auto; min-width:0; margin:0; padding:0; }
+.dsh-multichat .task-group-chat .group-user-footer>.group-user-actions { display:flex; flex:none; align-items:center; margin:0; padding:0; color:var(--mc-text-secondary); opacity:1; pointer-events:inherit; }
+.dsh-multichat .task-group-chat .group-user-action-buttons { display:flex; align-items:center; gap:0; }
+.dsh-multichat .task-group-chat .group-user-action-buttons>button,.dsh-multichat .task-group-chat .group-user-action-menu>.action-menu-trigger { display:grid; place-items:center; width:28px; height:28px; min-height:28px; padding:6px; border-radius:6px; }
+.dsh-multichat .task-group-chat .group-user-actions svg { width:16px; height:16px; stroke-width:1.6; }
+.dsh-multichat .task-group-chat .group-user-action-menu { display:none; }
+.dsh-multichat .task-group-chat .group-user-actions :is(button):focus-visible { outline:2px solid var(--mc-accent); outline-offset:2px; }
+.dsh-multichat .task-group-chat .group-user-footer { opacity:0; pointer-events:none; }
+.dsh-multichat .task-group-chat .group-user-message:is(:hover,:focus-within) .group-user-footer,
+.dsh-multichat .task-group-chat .group-user-footer:has([aria-expanded="true"],details[open]) { opacity:1; pointer-events:auto; }
+.dsh-multichat .task-group-chat .group-user-message:focus { outline:none; }
+.dsh-multichat .task-group-chat .group-user-message:focus-visible .group-user-bubble { box-shadow:0 0 0 2px color-mix(in srgb,var(--mc-accent) 35%,transparent); }
+.dsh-multichat .task-group-chat .group-inline-receipts { display:flex; align-items:center; gap:4px; min-height:28px; padding-inline-start:8px; border-inline-start:1px solid var(--mc-line); }
+.dsh-multichat .task-group-chat .group-receipt-avatar { width:28px; height:28px; min-height:28px; padding:3px; border-radius:6px; }
+.dsh-multichat .task-group-chat .group-receipt-avatar .dsh-member-avatar { --member-avatar-size:22px!important; }
+.dsh-multichat .task-group-chat .group-receipt-marker { right:0; bottom:0; width:9px; height:9px; border-width:1px; }
+.dsh-multichat .task-group-chat .group-receipt-overflow>summary { display:grid; place-items:center; width:28px; height:28px; min-height:28px; padding:0; font-size:11px; }
+.dsh-multichat .task-group-chat .group-receipt-overflow>.group-receipt-overflow-list { display:flex; flex-wrap:wrap; gap:4px; top:auto; bottom:calc(100% + 8px); max-width:min(232px,calc(100cqw - 40px)); overflow:visible; }
+.dsh-multichat .task-group-chat .group-user-footer :is(button,summary):focus-visible { outline:2px solid var(--mc-accent); outline-offset:2px; }
+.dsh-multichat .task-group-chat .group-user-footer .group-message-references>div { top:auto; bottom:calc(100% + 8px); }
+.dsh-multichat .task-group-chat .group-assistant-reply[data-streaming="true"] { animation:none; }
+
+/* The composer reacts as one surface. The text field has no nested dark ring. */
+.dsh-multichat .task-group-chat .task-group-composer { width:calc(100% - 40px); max-width:800px; margin:8px auto 16px; padding:12px; border:1px solid var(--mc-line); background:var(--mc-surface); box-shadow:0 2px 8px #00000003; transition:border-color 140ms ease; }
+.dsh-multichat .task-group-chat .task-group-composer:hover { border-color:color-mix(in srgb,var(--mc-text) 21%,var(--mc-surface)); }
+.dsh-multichat .task-group-chat .task-group-composer:focus-within { border-color:color-mix(in srgb,var(--mc-accent) 48%,var(--mc-surface)); background:color-mix(in srgb,var(--mc-accent) 1%,var(--mc-surface)); }
+.dsh-multichat .task-group-chat .task-group-composer>textarea,.dsh-multichat .task-group-chat .task-group-composer>textarea:focus,.dsh-multichat .task-group-chat .task-group-composer>textarea:focus-visible { border:0; outline:0; box-shadow:none; padding:8px 4px; min-height:40px; }
+.dsh-multichat .task-group-chat .task-group-composer :is(button,select,summary,input):focus-visible { outline:2px solid var(--mc-accent); outline-offset:2px; }
+.dsh-multichat .task-group-chat .room-audience { gap:4px; margin-bottom:4px; }
+.dsh-multichat .task-group-chat .room-audience>button { display:inline-flex; align-items:center; gap:6px; min-height:28px; padding:4px 8px; font-size:12px; }
+.dsh-multichat .task-group-chat .room-audience>button:first-child { font-size:12px; }
+.dsh-multichat .task-group-chat .group-delivery-preview[data-default-audience="true"] { display:none; }
+.dsh-multichat .task-group-chat .group-send { margin-inline-start:auto; flex:none; }
+.dsh-multichat .task-group-chat .group-stop { background:var(--mc-text); color:var(--mc-surface); }
+.dsh-multichat .task-group-chat .group-stop + .group-send { margin-inline-start:4px; }
+.dsh-multichat .group-stop-notice { margin:0 auto; padding:4px 20px; max-width:800px; font-size:12px; color:var(--mc-text-secondary); }
+.dsh-multichat .task-group-chat .group-mention-picker>button { display:flex; align-items:center; gap:8px; min-height:36px; }
+.dsh-multichat .task-group-chat .group-send-settings>div { max-height:min(420px,60vh); overflow:auto; }
+.dsh-multichat .task-group-chat .group-options>div { max-width:min(264px,calc(100vw - 96px)); }
+
+.dsh-multichat .dsh-multichat-group-layout[data-compact="true"] .dsh-multichat-member-rail { padding:12px 6px; gap:12px; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-rail-heading,.dsh-multichat [data-compact="true"] .group-member-label,.dsh-multichat [data-compact="true"] .group-member-configure,.dsh-multichat [data-compact="true"] .group-member-all>span,.dsh-multichat [data-compact="true"] .dsh-multichat-manage-members>span { display:none; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-rail-header { justify-content:center; padding:0; }
+.dsh-multichat [data-compact="true"] .group-member-all { justify-content:center; width:40px; padding:8px; }
+.dsh-multichat [data-compact="true"] .group-member-row { min-height:48px; }
+.dsh-multichat [data-compact="true"] .group-member-filter { justify-content:center; width:40px; padding:8px 4px; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-manage-members { justify-content:center; padding:8px; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-member-rail .team-activity-bar { flex-direction:column; padding:8px 0; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-member-rail .team-activity-detail { flex:auto; width:28px; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-member-rail .team-activity-detail>summary { justify-content:center; }
+.dsh-multichat [data-compact="true"] .dsh-multichat-member-rail .team-activity-detail>summary>span { display:none; }
+.dsh-multichat [data-compact="true"] .team-activity-deliver>span { display:none; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] { grid-template-columns:minmax(0,1fr) 56px; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"][data-compact="false"] .dsh-multichat-member-rail { position:absolute; grid-area:auto; inset:0 0 0 auto; width:min(272px,calc(100% - 48px)); z-index:30; box-shadow:var(--mc-shadow-menu); }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"][data-compact="false"] .dsh-multichat-group-body { grid-column:1; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"][data-compact="false"] .team-activity-detail>div { left:8px; bottom:96px; width:calc(100cqw - 16px); max-height:calc(100% - 120px); }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .dsh-multichat-rail-dismiss { display:block; position:absolute; inset:0; width:100%; height:100%; border-radius:0; background:#0001; z-index:20; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .task-group-composer { width:calc(100% - 24px); padding:8px; margin-bottom:12px; }
+/* The installed purge launcher is fixed at the host's lower right. Keep the
+   group send control above it in narrow panes without changing that plugin. */
+body:has(.dshp-launch) .dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .task-group-composer { margin-bottom:60px; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .task-group-stream-content { padding:20px 12px 12px; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] :is(.group-assistant-reply,.group-speaker-row) { width:100%; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .group-user-content>header { gap:4px; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .group-user-action-buttons { display:none; }
+.dsh-multichat .dsh-multichat-group-layout[data-narrow="true"] .group-user-action-menu { display:flex; }
+@media(max-width:700px) {
+  .dsh-multichat .task-group-chat .task-group-composer { width:calc(100% - 24px); padding:8px; margin-bottom:12px; }
+  .dsh-multichat .task-group-chat .task-group-stream-content { padding-inline:12px 24px; }
+  .dsh-multichat .task-group-chat .room-audience>button { padding:4px 6px; }
+}
+@media(hover:none) { .dsh-multichat .group-member-configure { opacity:1; }.dsh-multichat .task-group-chat .group-answer-actions>button,.dsh-multichat .task-group-chat .group-answer-actions summary { min-width:32px; min-height:32px; } }
+@media(hover:none) { .dsh-multichat .task-group-chat .group-user-action-buttons { display:none; }.dsh-multichat .task-group-chat .group-user-action-menu { display:flex; } }
+@media(prefers-reduced-motion:reduce) { .dsh-multichat .task-group-chat :is(.task-group-composer,.group-user-footer) { transition:none; } .dsh-multichat .group-member-status[data-state="running"] { animation:none; } }
+
+/* One status per failed member; actions come from the host recovery decision. */
+.dsh-multichat .group-recovery-notice { position:relative; flex:none; max-height:30%; overflow:auto; padding:10px 36px 10px 16px; margin:8px 12px; border:1px solid var(--mc-line); border-radius:10px; background:var(--mc-surface-subtle); }
+.dsh-multichat .group-recovery-notice>div+div { margin-top:10px; padding-top:10px; border-top:1px solid var(--mc-line); }
+.dsh-multichat .group-recovery-notice strong { font-size:12px; font-weight:500; }
+.dsh-multichat .group-recovery { display:flex; flex-direction:column; gap:6px; min-width:0; margin-top:4px; }
+.dsh-multichat .group-recovery-message { color:var(--mc-text-secondary); font-size:12px; line-height:1.6; overflow-wrap:anywhere; }
+.dsh-multichat .group-recovery-actions { display:flex; flex-wrap:wrap; gap:6px; }
+.dsh-multichat .group-recovery-actions>button { min-height:28px; padding:4px 8px; border:1px solid var(--mc-line); border-radius:6px; font-size:12px; }
+.dsh-multichat .team-recovery-member { margin-block:8px; }
+.dsh-multichat .task-group-chat .task-group-composer[data-private="true"] { border-color:var(--mc-accent); }
+.dsh-multichat .task-group-chat .group-mention-picker>button[aria-selected="true"] { background:var(--mc-selected); color:var(--mc-text); }
+.dsh-multichat .task-group-chat .group-mention-picker { max-width:calc(100% - 24px); overflow-wrap:anywhere; }
+.dsh-multichat .task-group-chat .group-composer-hint { display:block; padding:4px; overflow-wrap:anywhere; color:var(--mc-text-secondary); }
+.dsh-multichat .task-group-chat .message-path-editing { flex-wrap:wrap; gap:6px; }
+.dsh-multichat .task-group-chat .group-file-option small { overflow-wrap:anywhere; font-size:12px; }
+@container group-composer (max-width:520px) {
+  .dsh-multichat .task-group-chat .task-group-composer .group-options { position:static; }
+  .dsh-multichat .task-group-chat .task-group-composer .group-options>div { left:4px; right:auto; bottom:48px; }
+}
+.dsh-multichat .group-recovery-notice { padding:8px 12px; }
+.dsh-multichat .group-recovery-toggle { display:flex; justify-content:space-between; gap:16px; width:100%; min-height:30px; align-items:center; font-size:13px; }
+.dsh-multichat .group-recovery-toggle small { color:var(--mc-text-secondary); }
+.dsh-multichat .group-recovery-items>section { padding:8px 0; border-top:1px solid var(--mc-line); }
+.dsh-multichat .group-recovery-detail { font-size:12px; color:var(--mc-text-secondary); }
+.dsh-multichat .group-recovery-detail p { margin:4px 0; overflow-wrap:anywhere; }
+.dsh-multichat .group-live-members {
+  position:relative; flex:none; align-self:center; width:min(calc(100% - 40px),800px);
+  color:var(--mc-text-secondary); font-size:12px;
+}
+.dsh-multichat .group-live-members>summary {
+  display:flex; align-items:center; gap:6px; width:fit-content; max-width:100%; min-height:30px;
+  padding:2px 6px; border-radius:8px; list-style:none; cursor:pointer;
+}
+.dsh-multichat .group-live-members>summary::-webkit-details-marker { display:none; }
+.dsh-multichat .group-live-members>summary:hover,
+.dsh-multichat .group-live-members[open]>summary { background:var(--mc-hover); }
+.dsh-multichat .group-live-avatar { position:relative; display:grid; place-items:center; width:24px; height:24px; flex:none; }
+.dsh-multichat .group-live-badge {
+  position:absolute; inset-inline-end:-2px; bottom:-1px; display:grid; place-items:center;
+  width:13px; height:13px; border:1px solid var(--mc-surface); border-radius:50%;
+  background:var(--mc-surface-subtle); color:var(--mc-text-secondary);
+}
+.dsh-multichat .group-live-avatar[data-state="running"] .group-live-badge {
+  background:var(--mc-success); color:white;
+}
+.dsh-multichat .group-live-overflow { font-variant-numeric:tabular-nums; }
+.dsh-multichat .group-live-chevron { flex:none; }
+.dsh-multichat .group-live-members[open] .group-live-chevron { transform:rotate(180deg); }
+.dsh-multichat .group-live-members>ul {
+  position:absolute; z-index:12; bottom:calc(100% + 6px); inset-inline-start:0;
+  width:max-content; max-width:100%; max-height:min(260px,35dvh); overflow:auto; margin:0; padding:6px;
+  list-style:none; border:1px solid var(--mc-line); border-radius:10px; background:var(--mc-surface);
+  box-shadow:var(--mc-shadow-menu);
+}
+.dsh-multichat .group-live-members li {
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:8px;
+  padding:5px 6px; overflow-wrap:anywhere;
+}
+.dsh-multichat .group-live-members li strong { color:var(--mc-text); font-weight:500; }
+.dsh-multichat .group-live-members li>span:last-child { max-width:12ch; }
+.dsh-multichat .group-receipt-detail { position:relative; }
+.dsh-multichat .group-receipt-detail>summary { display:grid; place-items:center; list-style:none; cursor:pointer; }
+.dsh-multichat .group-receipt-detail>summary::-webkit-details-marker { display:none; }
+.dsh-multichat .group-receipt-details { position:absolute; z-index:10; bottom:calc(100% + 6px); inset-inline-end:0; display:grid; gap:6px; min-width:130px; width:max-content; max-width:min(230px,calc(100vw - 90px)); padding:10px; border:1px solid var(--mc-line); border-radius:8px; background:var(--mc-surface); box-shadow:var(--mc-shadow-menu); color:var(--mc-text); text-align:start; font-size:12px; }
+.dsh-multichat .group-receipt-details span { overflow-wrap:anywhere; }
+.dsh-multichat .group-receipt-details button { justify-self:start; color:var(--mc-accent); }
+.dsh-multichat .group-record-summary { margin:6px 0; color:var(--mc-text-secondary); font-size:12px; }
+.dsh-multichat .group-reading-author { position:absolute; z-index:4; top:4px; left:50%; transform:translateX(-50%); display:flex; gap:12px; align-items:center; max-width:calc(100% - 54px); min-height:30px; padding:4px 10px; border:1px solid var(--mc-line); border-radius:8px; background:var(--mc-surface); color:var(--mc-text-secondary); font-size:12px; white-space:nowrap; }
+.dsh-multichat .group-reading-author strong { overflow:hidden; text-overflow:ellipsis; color:var(--mc-text); }
+.dsh-multichat .group-reading-latest { position:absolute; z-index:4; bottom:12px; left:50%; transform:translateX(-50%); display:flex; flex-wrap:wrap; justify-content:center; gap:4px; width:max-content; max-width:calc(100% - 16px); }
+.dsh-multichat .group-reading-latest button { display:flex; gap:4px; align-items:center; justify-content:center; min-height:30px; padding:4px 10px; border:1px solid var(--mc-line); border-radius:16px; background:var(--mc-surface); font-size:12px; }
+.dsh-multichat .group-reply-collapse { display:block; margin-top:8px; padding:4px 8px; border:1px solid var(--mc-line); border-radius:6px; color:var(--mc-text-secondary); font-size:12px; }
+.dsh-multichat .group-reply-excerpt { color:var(--mc-text-secondary); overflow-wrap:anywhere; }
+@media (hover:hover) {
+  .dsh-multichat .task-group-chat .group-entry:has(.group-assistant-reply:hover) .group-answer-actions { opacity:1; pointer-events:auto; }
+}
+.dsh-multichat .task-group-chat .group-answer-actions :is(button,summary):focus-visible { outline:2px solid var(--mc-accent); outline-offset:2px; }
+.dsh-multichat .task-group-chat .group-long-reply { min-width:0; }
+.dsh-multichat .group-receipt-item:has(.group-receipt-detail[open])>.group-receipt-tooltip { opacity:0; }
+.dsh-multichat .task-group-chat .group-recent-files { display:grid; gap:4px; }
+.dsh-multichat .task-group-chat .group-recent-files button { text-align:start; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }

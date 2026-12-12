@@ -1,0 +1,20 @@
+DSH session presence and workspace hierarchy companion
+
+Includes build-time adaptations of DeepSeek Harness packages:
+- @deepseek-ai/dsh-api-session-controller 0.2.1-rc.2
+- @deepseek-ai/dsh-client-ui-workspace 0.2.1-rc.2
+Copyright (c) 2026 DeepSeek. MIT License; see LICENSE.
+Upstream repository: https://github.com/deepseek-ai/deepseek-harness
+
+Exact upstream package versions and source file SHA-256 values are recorded in
+upstream.json and upstream-workspace.json. Builds reject a different source.
+The controller preserves native execution and extends durable list presence.
+The workspace adaptation retains the original browser, native rows and actions,
+and adds an optional ownership projection/registration interface for plugins.
+The multichat plugin provides room membership and opens the existing native room
+entry. Native member rows, expansion and search ancestry are navigation only; they do
+not create agents, duplicate conversations or dispatch model work.
+
+Local changes: src/presence.ts, src/session-hierarchy.tsx,
+src/session-hierarchy.css; build transformations in
+scripts/build-session-presence.mjs and scripts/build-workspace-hierarchy.mjs.

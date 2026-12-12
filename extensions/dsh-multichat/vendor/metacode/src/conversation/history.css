@@ -1,0 +1,9 @@
+/* One anchoring owner: the virtualizer / conversation controller, never the browser as well. */
+.messages, .task-group-stream { overflow-anchor: none; }
+.message-stream-content { min-width: 0; width: 100%; }
+.history-boundary { position: relative; height: 1px; margin-bottom: -1px; overflow-anchor: none; }
+.history-feedback { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--mc-text-tertiary, #777); font-size: 11px; }
+.history-feedback button { color: inherit; border: 0; background: var(--mc-surface, white); padding: 2px 6px; border-radius: 4px; cursor: pointer; text-decoration: underline; }
+.history-spinner { animation: history-spin 1s linear infinite; }
+@keyframes history-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .history-spinner { animation: none; } }

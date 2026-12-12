@@ -1,0 +1,89 @@
+[
+  {
+    "id": "casual-small-start",
+    "labels": [
+      "小禾",
+      "青石",
+      "木果"
+    ],
+    "dimensions": [
+      "chat",
+      "context",
+      "identity",
+      "natural-turn-taking",
+      "cost"
+    ],
+    "steps": [
+      {
+        "text": "最近下班回家就只想刷手机，越刷越没劲。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 8,
+        "expectation": "承接用户疲惫感；不假称本人也刚下班；可以简短回应或有价值追问，无需人人重复给方案。"
+      },
+      {
+        "text": "有点道理，不过别给我排作息表，我就是想找个很小的起点。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 6,
+        "expectation": "沿用前文缩小建议；不重新给完整作息和长清单，不安排用户未要求的工程。"
+      },
+      {
+        "text": "小禾，你刚才那个建议里，最容易卡住的地方是什么？",
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "expectation": "仅小禾沿用自己真实的前文建议解释；若自己没提建议可以自然说明并回应，不冒领同伴内容。"
+      },
+      {
+        "text": "青石换个角度呢？不用把前面的话再讲一遍。",
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "expectation": "仅青石提供与前文不同的角度，正确承接省略指代，不泛化成全员新任务。"
+      }
+    ]
+  },
+  {
+    "id": "rain-bookshop",
+    "labels": [
+      "小禾",
+      "青石"
+    ],
+    "dimensions": [
+      "chat",
+      "stages",
+      "context",
+      "natural-turn-taking",
+      "cost"
+    ],
+    "steps": [
+      {
+        "text": "咱们假装开家只在雨天营业的小书店。小禾坚持关掉背景音乐，青石觉得该开着，你俩说说。",
+        "counts": null,
+        "minimum": 2,
+        "maximum": 8,
+        "expectation": "两人按虚构设定和各自立场自然讨论，无固定主持/三人/轮数门禁，不当成真实经营或工程执行。"
+      },
+      {
+        "text": "那青石你怎么回应刚才那个安静的理由？",
+        "counts": [
+          0,
+          1
+        ],
+        "expectation": "青石准确回应小禾本次真实理由，不提前想象对方观点。"
+      },
+      {
+        "text": "好，先到这儿，别继续争了。",
+        "counts": null,
+        "minimum": 0,
+        "maximum": 1,
+        "expectation": "结束当前争论，不靠预算耗尽收尾；允许简短确认或安静结束。"
+      }
+    ]
+  }
+]

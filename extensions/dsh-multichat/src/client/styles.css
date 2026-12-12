@@ -1,0 +1,148 @@
+@import '../../vendor/metacode/src/conversation/reading.css';
+@import '../../vendor/metacode/src/conversation/navigation.css';
+
+/* Meta-Code design/tokens.css geometry, with colors inherited from DSH. */
+.dsh-multichat {
+  --mc-r-sm:4px; --mc-r-md:6px; --mc-r-lg:8px;
+  --mc-space-1:4px; --mc-space-2:8px; --mc-space-3:12px; --mc-space-4:16px; --mc-space-6:24px; --mc-space-8:32px;
+  --mc-reply-font-size:14.5px; --mc-reply-line-height:1.68; --mc-reply-paragraph-gap:12px; --mc-reply-row-gap:6px;
+  --mc-content:820px; --mc-agent-rail-width:38px; --mc-fast:140ms; --mc-normal:200ms;
+  --mc-canvas:Canvas; --mc-canvas-subtle:var(--mc-surface-subtle); --mc-control:Canvas;
+  --mc-surface-muted:var(--mc-selected); --mc-overlay:Canvas; --mc-brand:CanvasText; --mc-brand-inverse:Canvas;
+  --mc-line-strong:color-mix(in srgb,CanvasText 28%,Canvas); --mc-backdrop:#0005;
+  --mc-success:#2f7d4d; --mc-warning:#9a6a22; --mc-info:var(--mc-accent); --mc-focus:var(--mc-accent);
+  --mc-shadow:#0003; --mc-shadow-menu:0 8px 24px #0002,0 1px 3px #0001; --mc-shadow-dialog:0 20px 64px #0003,0 3px 10px #0001;
+}
+
+.dsh-multichat { --mc-text:CanvasText; --mc-text-secondary:color-mix(in srgb,CanvasText 66%,Canvas); --mc-text-tertiary:color-mix(in srgb,CanvasText 48%,Canvas); --mc-surface:Canvas; --mc-surface-subtle:color-mix(in srgb,CanvasText 4%,Canvas); --mc-line:color-mix(in srgb,CanvasText 13%,Canvas); --mc-hover:color-mix(in srgb,CanvasText 6%,Canvas); --mc-selected:color-mix(in srgb,CanvasText 9%,Canvas); --mc-accent:#3b6eaf; --mc-danger:#b94336; --mc-border:var(--mc-line); --mc-bg:var(--mc-surface); font-family:inherit; color:var(--mc-text); color-scheme:inherit; }
+.dsh-multichat *, .dsh-multichat *::before,.dsh-multichat *::after {box-sizing:border-box;}
+:where(.dsh-multichat) :where(button,input,textarea,select) {font:inherit;}
+:where(.dsh-multichat) :where(button) {cursor:pointer;color:inherit;background:transparent;border:0;border-radius:6px;padding:6px;}
+:where(.dsh-multichat) :where(button:hover) {background:var(--mc-hover);}
+:where(.dsh-multichat) :where(button:disabled) {opacity:.5;cursor:default;}
+.dsh-multichat :focus-visible {outline:2px solid var(--mc-accent);outline-offset:2px;}
+.dsh-multichat .primary {background:var(--mc-text);color:var(--mc-surface);padding:8px 14px;}
+.multichat-page {display:flex;height:100%;min-height:0;overflow:hidden;background:var(--mc-surface);}
+.multichat-room-list {width:220px;min-width:180px;display:flex;flex-direction:column;border-right:1px solid var(--mc-line);background:var(--mc-surface-subtle);}
+.multichat-room-list>header {display:flex;align-items:center;justify-content:space-between;padding:17px 14px 12px;}
+.multichat-room-list h2 {font-size:14px;margin:0;font-weight:600;}
+.multichat-room-list nav {padding:0 8px;overflow:auto;flex:1;}
+.multichat-room-list nav>button {display:flex;width:100%;gap:10px;align-items:center;text-align:left;padding:11px 9px;margin-bottom:3px;}
+.multichat-room-list nav>button[aria-current] {background:var(--mc-selected);}
+.multichat-room-list nav span {display:flex;flex-direction:column;min-width:0;flex:1;gap:4px;}
+.multichat-room-list nav strong {font-size:13px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.multichat-room-list small,.multichat-room-list footer {font-size:11px;color:var(--mc-text-tertiary);}
+.multichat-room-list footer {padding:16px;}
+.multichat-main {flex:1;min-width:0;display:flex;flex-direction:column;min-height:0;}
+.multichat-room {display:flex;flex:1;flex-direction:column;min-height:0;position:relative;}
+.multichat-room-header {min-height:60px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--mc-line);padding:10px 18px;}
+.multichat-room-header>div:first-child {flex:1;min-width:0;}
+.multichat-room-header h1 {font-size:14px;font-weight:600;margin:0 0 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.multichat-room-header span {font-size:11px;color:var(--mc-text-secondary);}
+.multichat-toolbar {display:flex;max-width:65%;min-width:0;}
+.multichat-room-body {display:flex;flex:1;min-height:0;position:relative;}
+.multichat-chat-host {flex:1;min-height:0;min-width:0;}
+.multichat-room-body>.task-collaboration-panel {width:248px;flex-shrink:0;}
+.multichat-empty {display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:32px;color:var(--mc-text-secondary);}
+.multichat-empty h1 {font-size:22px;font-weight:500;color:var(--mc-text);margin:0;}
+.multichat-empty p {font-size:13px;max-width:350px;line-height:1.8;margin:0 0 12px;}
+.multichat-create {background:var(--mc-surface);color:var(--mc-text);width:min(510px,calc(100vw - 28px));border:1px solid var(--mc-line);border-radius:12px;padding:0;max-height:calc(100dvh - 30px);}
+.multichat-create::backdrop {background:#0006;}
+.multichat-create form {padding:20px;display:flex;flex-direction:column;gap:17px;}
+.multichat-create header {display:flex;align-items:center;justify-content:space-between;}
+.multichat-create h2 {font-size:17px;margin:0;}
+.multichat-create label {display:flex;flex-direction:column;gap:8px;font-size:13px;}
+.multichat-create input,.multichat-create textarea,.multichat-create select {background:var(--mc-surface);border:1px solid var(--mc-line);border-radius:6px;color:inherit;padding:9px 10px;min-width:0;}
+.multichat-directory {display:flex;gap:8px;}.multichat-directory input {flex:1;}
+.multichat-create footer {display:flex;justify-content:flex-end;gap:8px;}
+.multichat-hint {font-size:12px;line-height:1.65;color:var(--mc-text-secondary);margin:0;}
+.multichat-error {color:var(--mc-danger);background:var(--mc-surface-subtle);font-size:12px;line-height:1.6;padding:10px 16px;overflow-wrap:anywhere;margin:0;}
+.multichat-mobile-list {display:none;}
+.multichat-return {position:absolute;bottom:10px;right:12px;}
+@media(max-width:1000px) {.multichat-room-list {width:180px;min-width:160px;}.multichat-room-body>.task-collaboration-panel {position:absolute;right:0;top:0;bottom:0;z-index:15;box-shadow:-8px 0 24px #0001;}}
+@media(max-width:700px) {.multichat-room-list {display:none;}.multichat-mobile-list {display:flex;align-items:center;font-size:12px;padding:7px 12px;align-self:flex-start;}.room-list-open .multichat-room-list {display:flex;position:absolute;inset:0 auto 0 0;z-index:30;width:240px;box-shadow:8px 0 30px #0002;}.multichat-room-header {padding:8px 12px;}.multichat-toolbar {max-width:70%;}.multichat-room-header h1 {font-size:13px;}}
+
+/* Conversation-embedded surfaces: the Session header, composer and sidebar
+   stay the shipped ones, so these styles only cover the extra seats. */
+.dsh-multichat .dsh-multichat-spin {animation:dsh-multichat-spin 1s linear infinite;}
+@keyframes dsh-multichat-spin {to {transform:rotate(360deg);}}
+.dsh-multichat.dsh-multichat-mode {display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:20px;color:var(--dsw-alias-label-secondary,var(--mc-text-secondary));}
+.dsh-multichat .dsh-multichat-mode-kind {display:inline-flex;align-items:center;gap:5px;color:var(--dsw-alias-label-tertiary,var(--mc-text-tertiary));}
+.dsh-multichat .dsh-multichat-mode-members {color:var(--dsw-alias-label-tertiary,var(--mc-text-tertiary));}
+.dsh-multichat.dsh-multichat-mode button {display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border:1px solid var(--mc-line);border-radius:999px;font-size:12px;line-height:18px;color:inherit;background:transparent;}
+.dsh-multichat.dsh-multichat-mode button:hover:not(:disabled) {background:var(--mc-hover);}
+.dsh-multichat .dsh-multichat-mode-error {color:var(--mc-danger);}
+.dsh-multichat.dsh-multichat-loading {display:flex;align-items:center;justify-content:center;gap:8px;padding:32px;font-size:13px;color:var(--mc-text-secondary);}
+.dsh-multichat.dsh-multichat-invite {display:flex;flex-direction:column;gap:14px;max-width:560px;margin:0 auto;padding:24px;border:1px solid var(--mc-line);border-radius:12px;background:var(--mc-surface);}
+.dsh-multichat.dsh-multichat-invite>header {display:flex;flex-direction:column;gap:6px;}
+.dsh-multichat.dsh-multichat-invite h2 {font-size:16px;font-weight:600;margin:0;}
+.dsh-multichat.dsh-multichat-invite p {font-size:12px;line-height:1.7;margin:0;color:var(--mc-text-secondary);}
+.dsh-multichat.dsh-multichat-invite label {display:flex;flex-direction:column;gap:6px;font-size:12px;}
+.dsh-multichat.dsh-multichat-invite fieldset {border:1px solid var(--mc-line);border-radius:8px;padding:10px 12px 12px;margin:0;display:flex;flex-direction:column;gap:8px;}
+.dsh-multichat.dsh-multichat-invite legend {font-size:12px;padding:0 4px;color:var(--mc-text-secondary);}
+.dsh-multichat .dsh-multichat-invite-row {display:flex;gap:6px;align-items:center;}
+.dsh-multichat .dsh-multichat-invite-row input {flex:1;min-width:0;}
+.dsh-multichat.dsh-multichat-invite input {background:var(--mc-surface);border:1px solid var(--mc-line);border-radius:6px;color:inherit;padding:7px 9px;font-size:13px;}
+.dsh-multichat .dsh-multichat-invite-add {display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;padding:4px 8px;}
+.dsh-multichat.dsh-multichat-invite footer {display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.dsh-multichat.dsh-multichat-invite footer small {font-size:11px;color:var(--mc-text-tertiary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+.dsh-multichat.dsh-multichat-invite footer button.primary {display:inline-flex;align-items:center;gap:6px;flex:none;}
+.dsh-multichat.dsh-multichat-group {display:flex;flex-direction:column;flex:1;min-height:0;width:100%;}
+/* DSH retains this resident editor's draft. The group has its own upstream composer. */
+[data-conversation-content]:has(.dsh-multichat-group) > [data-conversation-scroll] > [data-composer-seat] {display:none;}
+/* The native Chat lets its View grow and scrolls the entire body. Meta-Code's
+   group instead keeps its composer visible and scrolls its own timeline. */
+[data-conversation-scroll]:has(.dsh-multichat-group) {overflow:hidden;}
+[data-conversation-scroll]:has(.dsh-multichat-group) > [data-slot="conversation.session"] > :has(> [data-slot="conversation.view"] .dsh-multichat-group) {flex:1 1 0;min-height:0;overflow:hidden;}
+.dsh-multichat .dsh-multichat-group-bar {display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px solid var(--mc-line);}
+.dsh-multichat .dsh-multichat-group-title {display:inline-flex;align-items:center;gap:7px;min-width:0;font-size:13px;}
+.dsh-multichat .dsh-multichat-group-title strong {font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dsh-multichat .dsh-multichat-group-title small {color:var(--mc-text-tertiary);font-size:11px;}
+.dsh-multichat .dsh-multichat-group-toolbar {display:flex;flex:1;min-width:0;overflow:hidden;}
+.dsh-multichat .dsh-multichat-group-members {display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:4px 9px;border:1px solid var(--mc-line);border-radius:999px;background:transparent;}
+.dsh-multichat .dsh-multichat-group-members[aria-expanded="true"] {background:var(--mc-selected);}
+.dsh-multichat .dsh-multichat-group-body {display:flex;flex:1;min-height:0;position:relative;}
+.dsh-multichat .dsh-multichat-group-stream {flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;}
+.dsh-multichat .dsh-multichat-group-body>.task-collaboration-panel {width:248px;flex:none;}
+.dsh-multichat .dsh-multichat-group-hint {display:flex;align-items:center;gap:5px;font-size:11px;color:var(--mc-text-tertiary);padding:6px 4px 0;margin:0;}
+.dsh-multichat.dsh-multichat-rooms {display:flex;flex-direction:column;gap:12px;padding:20px;height:100%;overflow:auto;}
+.dsh-multichat.dsh-multichat-rooms>header {display:flex;align-items:center;gap:8px;}
+.dsh-multichat.dsh-multichat-rooms h1 {font-size:16px;font-weight:600;margin:0;}
+.dsh-multichat.dsh-multichat-rooms>header small {font-size:11px;color:var(--mc-text-tertiary);}
+.dsh-multichat .dsh-multichat-rooms-list {list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;}
+.dsh-multichat .dsh-multichat-rooms-list button {display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:9px 10px;border-radius:8px;}
+.dsh-multichat .dsh-multichat-rooms-list button:hover {background:var(--mc-hover);}
+.dsh-multichat .dsh-multichat-rooms-list span {display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;}
+.dsh-multichat .dsh-multichat-rooms-list strong {font-size:13px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.dsh-multichat .dsh-multichat-rooms-list small {font-size:11px;color:var(--mc-text-tertiary);}
+.dsh-multichat-rooms-list>li {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;}
+.dsh-multichat .dsh-multichat-rooms-list>li>button+button {width:auto;font-size:12px;white-space:nowrap;color:var(--mc-text-secondary);}
+.dsh-multichat .dsh-multichat-directory {grid-column:1/-1;}
+.dsh-multichat .dsh-multichat-directory button {width:auto;display:inline-flex;font-size:12px;}
+.dsh-multichat-native-link {display:flex;align-items:center;font-size:12px;}
+.dsh-multichat-native-link button {display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
+.dsh-multichat-native-link [role=alert] {color:var(--mc-danger);max-width:180px;overflow:hidden;}
+@media(max-width:1000px) {.dsh-multichat .dsh-multichat-group-body>.task-collaboration-panel {position:absolute;right:0;top:0;bottom:0;z-index:15;box-shadow:-8px 0 24px #0001;background:var(--mc-surface);}}
+
+.dsh-multichat-rooms-list>li:has(.dsh-multichat-directory){flex-wrap:wrap}
+.dsh-multichat-directory{flex:1 0 100%;padding:14px;border-top:1px solid var(--border-color,#8883);min-width:0}
+.dsh-multichat-directory form{display:flex;align-items:end;gap:8px;flex-wrap:wrap}
+.dsh-multichat-directory label{display:flex;flex-direction:column;gap:6px;flex:1;min-width:120px}
+.dsh-multichat-directory input{padding:8px;border:1px solid var(--border-color,#8884);border-radius:8px;color:inherit;background:transparent}
+.dsh-multichat-directory ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.dsh-multichat-directory li{display:block;min-width:0}
+.dsh-multichat-directory li>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dsh-multichat-directory strong{overflow-wrap:anywhere}
+.dsh-multichat-directory small{opacity:.65}
+.dsh-multichat-directory button{padding:6px 10px;border:1px solid var(--border-color,#8883);border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.dsh-multichat-directory details{padding:8px 0 0 12px}
+.dsh-multichat-directory summary{cursor:pointer;font-size:12px}
+.dsh-multichat-history{margin-top:16px;padding:12px;border:1px solid var(--mc-line);border-radius:10px;min-width:0}
+.dsh-multichat-history>header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.dsh-multichat-history>p{font-size:12px;color:var(--mc-text-secondary);line-height:1.6}
+.dsh-multichat-history-messages{max-height:480px;overflow:auto;overflow-wrap:anywhere;display:grid;gap:12px}
+.dsh-multichat-history-messages article{padding:10px;background:var(--mc-hover);border-radius:8px;min-width:0}
+.dsh-multichat-history-messages article>small{display:block;margin-bottom:8px}
+.dsh-multichat-history .markdown-body{min-width:0;max-width:100%;font-size:13px}
+.dsh-multichat-history pre{max-width:100%;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.dsh-multichat-history .activity-timeline{max-height:380px;overflow:auto}

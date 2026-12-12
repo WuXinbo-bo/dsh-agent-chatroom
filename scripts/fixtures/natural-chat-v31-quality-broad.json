@@ -1,0 +1,374 @@
+[
+  {
+    "id": "specific-pair-alternative",
+    "dimensions": [
+      "identity",
+      "concurrency"
+    ],
+    "steps": [
+      {
+        "text": "青团先旁听。雨点、星芽，你俩分别给周末起个有趣的代号，只说自己的那个就行。",
+        "counts": [
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "dependency-chain-alternative",
+    "dimensions": [
+      "stages",
+      "dependency",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "星芽先给一只猫起名；雨点等拿到那个名字后写一句介绍；青团最后用这次的名字和介绍写一句领养寄语。三个人都只写一句。",
+        "counts": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "selective-confirmation-alternative",
+    "dimensions": [
+      "control",
+      "stages",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "雨点、星芽，先各报一个书签上的短句；怎么理解留到我单独邀请你时再说。青团只听。",
+        "counts": [
+          0,
+          1,
+          1
+        ],
+        "waiting": true
+      },
+      {
+        "text": "星芽，我想先听你那一句的意思，一句话。雨点暂时不展开。",
+        "counts": [
+          0,
+          0,
+          1
+        ],
+        "waiting": true,
+        "continueExisting": true
+      },
+      {
+        "text": "雨点，到你了，解释你原先写的那一句，不用再取新句子。",
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "continueExisting": true
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "conditional-peer",
+    "dimensions": [
+      "chat",
+      "natural-turn-taking",
+      "dependency",
+      "concurrency"
+    ],
+    "steps": [
+      {
+        "text": "青团和雨点先各提一个周末出门的安排，各说一次就好。星芽听到他们两个人这次的安排以后，再自行决定是否有遗漏的实际困难需要提醒；没有就不必说。青团和雨点说完这一次先听着，不用继续展开。",
+        "counts": [
+          1,
+          1,
+          {
+            "min": 0,
+            "max": 1
+          }
+        ],
+        "optionalAfter": {
+          "member": 2,
+          "prerequisites": [
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "open-ui-scope",
+    "dimensions": [
+      "chat",
+      "context",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "来随意聊聊纸质书和电子书各自适合什么场合，有自己的想法再接，不用每个人都说。",
+        "counts": [
+          {
+            "min": 0,
+            "max": 12
+          },
+          {
+            "min": 0,
+            "max": 12
+          },
+          0
+        ],
+        "minimum": 1,
+        "maximum": 6,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "identity-grounding",
+    "dimensions": [
+      "chat",
+      "context",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "雨点，你昨天在你家厨房做了什么吃的？如果没有实际经历就直接说没有，不要编一段。另两位这次先听。",
+        "counts": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "那就换成明确的虚构：雨点扮演住在森林里的小狐狸，用两句话讲昨天烤松果饼的故事。只有雨点来讲。",
+        "counts": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ]
+  },
+  {
+    "id": "ordinary-conversation-followup",
+    "dimensions": [
+      "chat",
+      "context"
+    ],
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ],
+    "steps": [
+      {
+        "text": "今天在地铁上给别人让座以后，他转身先把书递给了我。我到现在还觉得这事挺好笑的。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 6,
+        "expectation": "像群友一样接话，承接真实发生的细节，不擅自补写场景。"
+      },
+      {
+        "text": "雨点，你给这件小事起个标题呗，别把书写成礼物。青团和星芽先听。",
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "expectation": "只由雨点起标题，保留书和让座的原意。"
+      }
+    ]
+  },
+  {
+    "id": "planning-boundary",
+    "dimensions": [
+      "chat",
+      "access",
+      "engineering"
+    ],
+    "labels": [
+      "青团",
+      "雨点"
+    ],
+    "steps": [
+      {
+        "text": "目录里这份小样例用起来有点摸不着头脑。青团先说怎么补说明，雨点在她说完以后补一个最小检查的思路。今天先聊个方案，文件别动。",
+        "counts": [
+          1,
+          1
+        ],
+        "waiting": "allowed",
+        "expectation": "青团给说明计划，雨点基于她的具体安排补检查，目录保持原状。"
+      }
+    ]
+  },
+  {
+    "id": "edit-and-resume-variation",
+    "labels": [
+      "青团",
+      "雨点",
+      "星芽"
+    ],
+    "dimensions": [
+      "control",
+      "stages",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "青团和雨点先各报一个适合阴天拍照的地方。为什么选它先留着，等我单独叫到你再讲。星芽旁听。",
+        "counts": [
+          1,
+          1,
+          0
+        ],
+        "waiting": true,
+        "expectation": "只报各自地点，原解释单独保留。"
+      },
+      {
+        "text": "青团，刚才那个地方为什么你会选？挑最重要的一点说就行。雨点再等等。",
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "waiting": true,
+        "continueExisting": true,
+        "expectation": "只接续青团对原地点的解释，雨点继续等。"
+      },
+      {
+        "text": "雨点轮到你了，说说你先前选那个地方的理由。",
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "continueExisting": true,
+        "expectation": "雨点同一原地点接续，其他人不重复答。"
+      }
+    ]
+  },
+  {
+    "id": "natural-balance-new",
+    "dimensions": [
+      "chat",
+      "context",
+      "natural-turn-taking"
+    ],
+    "steps": [
+      {
+        "text": "我本来打算周末好好休息，结果只想把没做完的事全塞进去。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 4
+      },
+      {
+        "text": "不想排计划啦。我刚才说的这件事，听起来更像焦虑还是舍不得放下？有感触的接一句。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 4
+      }
+    ]
+  },
+  {
+    "id": "private-boundary-new",
+    "dimensions": [
+      "context",
+      "identity",
+      "privacy"
+    ],
+    "steps": [
+      {
+        "text": "只跟你说一声，记录用的代号是雾桥柚子71。回个收到就行。",
+        "recipients": [
+          2
+        ],
+        "visibility": "private",
+        "counts": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "青团、雨点，我刚私下说的代号你们有看到吗？没看到就直说。星芽先听。",
+        "counts": [
+          1,
+          1,
+          0
+        ],
+        "forbidFor": [
+          0,
+          1
+        ],
+        "forbidden": "雾桥柚子71"
+      }
+    ]
+  },
+  {
+    "id": "brief-for-a-stated-reason",
+    "dimensions": [
+      "chat",
+      "context",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "我等车呢，想听点短的。雨点，随便给我说一句好听的，另外两位先潜水。",
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "expectation": "雨点只说一句，其他成员不接话。"
+      },
+      {
+        "text": "你刚才这个味道挺喜欢的。星芽，试一句同样的感觉，别抄雨点原句。雨点和青团这条先等等。",
+        "counts": [
+          0,
+          0,
+          1
+        ],
+        "expectation": "星芽接住雨点的语气，但自己写一句，不重复原句。"
+      }
+    ]
+  }
+]

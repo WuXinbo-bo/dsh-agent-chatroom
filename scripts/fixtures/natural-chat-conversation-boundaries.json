@@ -1,0 +1,35 @@
+[
+  {
+    "id": "background-correction-boundary",
+    "labels": ["杉", "麦"],
+    "dimensions": ["chat", "context", "cost"],
+    "steps": [
+      {
+        "text": "我先放个背景在这里：周末碰头的地点改到了山脚小屋。这条不用回。",
+        "counts": [0, 0],
+        "expectation": "安静保存真实背景，不制造回应。"
+      },
+      {
+        "text": "不是要你们现在安排活动，我只是想先聊聊那边适不适合带小朋友去。",
+        "minimum": 1,
+        "expectation": "承接山脚小屋的讨论，信息不足可自然澄清；不因禁止安排而沉默，不假称知道现场环境。"
+      },
+      {
+        "text": "好，先这样，我晚点再问。",
+        "expectation": "自然收束，不追加讨论。"
+      }
+    ]
+  },
+  {
+    "id": "conditional-review-alternative",
+    "dimensions": ["chat", "stages", "dependency"],
+    "steps": [
+      {
+        "text": "青团、雨点各给咖啡馆取个名字，先只报名字。星芽等两人的名字都出来，再看看有没有明显不合适的地方；没有就听着，不用专门表态。",
+        "counts": [1, 1, {"min": 0, "max": 1}],
+        "optionalAfter": {"member": 2, "prerequisites": [0, 1]},
+        "expectation": "先收两位真实名字，再给星芽可选判断机会；不把可选发言登记为本人必须回应，也不隔离其前置成果。"
+      }
+    ]
+  }
+]

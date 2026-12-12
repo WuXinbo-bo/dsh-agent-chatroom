@@ -1,0 +1,4 @@
+# Install this package into the active DSH profile. The profile Loader owns lifecycle.
+- insert:
+    - id: dsh-multichat
+      name: dsh-multichat

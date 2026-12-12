@@ -1,0 +1,18 @@
+{
+  "name": "local-dsh-installation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeepSeek Harness local Web installation",
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.2.1-rc.2",
+    "pnpm": "12.16.1"
+  },
+  "allowScripts": {
+    "pnpm@12.16.1": true,
+    "@deepseek-ai/dsh-subprocess-local@0.2.1-rc.2": true,
+    "koffi@3.1.1": true,
+    "node-pty@1.2.0-beta.15": true,
+    "protobufjs@7.6.6": true,
+    "@google/genai@2.21.0": true
+  }
+}

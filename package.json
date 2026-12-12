@@ -1,0 +1,33 @@
+{
+  "name": "dsh-multichat-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "extensions/*"
+  ],
+  "scripts": {
+    "build": "node scripts/build-session-presence.mjs && node scripts/build-workspace-hierarchy.mjs && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./scripts/test-dsh-runtime.mjs --import tsx --test extensions/dsh-multichat/tests/*.test.ts",
+    "test:upstream": "node scripts/test-upstream.mjs",
+    "test:evaluation": "node --test scripts/tests/*.test.mjs",
+    "check": "npm run verify:sources && npm run typecheck && npm test && npm run test:evaluation && npm run test:upstream && npm run build",
+    "verify:sources": "node scripts/verify-metacode.mjs",
+    "import:metacode": "node scripts/import-metacode.mjs"
+  },
+  "devDependencies": {
+    "@agentclientprotocol/sdk": "1.4.0",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.2",
+    "@openai/codex-sdk": "0.144.1",
+    "@types/express": "5.0.6",
+    "@types/node": "24.13.3",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.1",
+    "postcss": "8.5.26",
+    "tsx": "4.23.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

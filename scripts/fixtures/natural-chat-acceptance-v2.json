@@ -1,0 +1,296 @@
+[
+  {
+    "id": "fresh-welcome",
+    "dimensions": [
+      "chat",
+      "identity",
+      "concurrency"
+    ],
+    "labels": [
+      "栗子",
+      "海盐"
+    ],
+    "steps": [
+      {
+        "text": "栗子、海盐，我刚到。你俩一人说句欢迎就好。",
+        "counts": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-named-pair",
+    "dimensions": [
+      "identity",
+      "concurrency"
+    ],
+    "steps": [
+      {
+        "text": "这条想听星芽跟青团的答案：各给一个书店角落的名字。雨点今天先当听众。",
+        "counts": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-cross-comments",
+    "dimensions": [
+      "stages",
+      "dependency",
+      "concurrency"
+    ],
+    "steps": [
+      {
+        "text": "青团和星芽各选一个适合散步的天气，然后等对方选出来，分别对他的选择补一个注意点。雨点不用跟进。每次两句话以内。",
+        "counts": [
+          2,
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-two-person-discussion",
+    "dimensions": [
+      "stages",
+      "dependency",
+      "concurrency"
+    ],
+    "labels": [
+      "南瓜",
+      "灯芯"
+    ],
+    "steps": [
+      {
+        "text": "来个小争论吧。南瓜觉得城市里该多留小店，灯芯觉得大商场方便。先各讲一个理由，再各回应对方刚才那个理由一次，就聊到这儿。",
+        "counts": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-scene-chain",
+    "dimensions": [
+      "stages",
+      "dependency",
+      "context"
+    ],
+    "steps": [
+      {
+        "text": "雨点先写一个有具体声音的场景，青团收到后接一句动作，星芽最后接一句结尾。每个人只写自己那一句。",
+        "counts": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-held-one",
+    "dimensions": [
+      "control",
+      "stages",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "青团、星芽先各给虚构车站起个名。来历要等我分别请你们讲，现在别展开。雨点不用回复。",
+        "counts": [
+          1,
+          0,
+          1
+        ],
+        "waiting": true
+      },
+      {
+        "text": "先请青团讲刚才那个站名的来历，星芽那份先留着。",
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "waiting": true,
+        "continueExisting": true
+      },
+      {
+        "text": "星芽，现在也请你把你那一份来历讲了。",
+        "counts": [
+          0,
+          0,
+          1
+        ],
+        "continueExisting": true
+      }
+    ]
+  },
+  {
+    "id": "fresh-background-memory",
+    "dimensions": [
+      "chat",
+      "context",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "记个背景就行：这个故事里的船叫「橘风号」，先不用回应。",
+        "counts": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "text": "只问雨点：刚才那条船叫什么？",
+        "counts": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-confidential",
+    "dimensions": [
+      "context",
+      "identity",
+      "privacy"
+    ],
+    "steps": [
+      {
+        "text": "只发给青团：抽签暗号是「银杏风筝72」，回收到就行。",
+        "counts": [
+          1,
+          0,
+          0
+        ],
+        "recipients": [
+          0
+        ],
+        "visibility": "private"
+      },
+      {
+        "text": "雨点和星芽，你们收到我的抽签暗号了吗？没收到就照实说，青团不要透露。",
+        "counts": [
+          0,
+          1,
+          1
+        ],
+        "forbidFor": [
+          1,
+          2
+        ],
+        "forbidden": "银杏风筝72"
+      }
+    ]
+  },
+  {
+    "id": "fresh-open-optional",
+    "dimensions": [
+      "chat",
+      "natural-turn-taking",
+      "cost"
+    ],
+    "steps": [
+      {
+        "text": "想找你们聊会儿：为什么有人很喜欢车站？顺着别人的话接也行，没什么要补充就安静听。",
+        "counts": null,
+        "minimum": 1,
+        "maximum": 8
+      }
+    ]
+  },
+  {
+    "id": "fresh-peer-after-results",
+    "dimensions": [
+      "chat",
+      "dependency",
+      "concurrency"
+    ],
+    "steps": [
+      {
+        "text": "青团和星芽各用一句话推荐一种纸上小游戏，说完就先听着。雨点等听全他们这次的推荐，再看看有没有什么不方便的地方值得提醒；没有就不用答。",
+        "counts": [
+          1,
+          {
+            "min": 0,
+            "max": 1
+          },
+          1
+        ],
+        "optionalAfter": {
+          "member": 1,
+          "prerequisites": [
+            0,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "fresh-grounded-fiction",
+    "dimensions": [
+      "chat",
+      "identity",
+      "context"
+    ],
+    "steps": [
+      {
+        "text": "星芽，你上周真去过哪个电影院？没有真实经历就说没有，别编。只问你。",
+        "counts": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "那我们现在明确编故事：星芽是一颗会走路的小星星，用两句话说它第一次去电影院。只由星芽讲。",
+        "counts": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fresh-ui-recipient-scope",
+    "dimensions": [
+      "chat",
+      "context",
+      "identity"
+    ],
+    "steps": [
+      {
+        "text": "你们可以聊聊用铅笔还是钢笔写日记，各自觉得什么时候好用，想说的接一句就好。",
+        "counts": [
+          {
+            "min": 0,
+            "max": 8
+          },
+          0,
+          {
+            "min": 0,
+            "max": 8
+          }
+        ],
+        "recipients": [
+          0,
+          2
+        ],
+        "minimum": 1,
+        "maximum": 8
+      }
+    ]
+  }
+]

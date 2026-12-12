@@ -1,0 +1,1769 @@
+{
+  "revision": "a185b7bd7e7ec1819093df32f36ee8cbd82053dd",
+  "files": [
+    {
+      "path": "scripts/fixtures/legacy-group-exchange.mjs",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "sha256": "1f03b73f73a2327e68d5ac72c20dcdede280e62ed9a065003272608eccc13ec8",
+      "bytes": 1331
+    },
+    {
+      "path": "scripts/fixtures/question-navigation-data.ts",
+      "sha256": "0664749c5fc801ea3645480ad4929a84f0d420af1d9cb7b5c8983b0c3b064b0c",
+      "bytes": 1100
+    },
+    {
+      "path": "scripts/helpers/viteSsr.mjs",
+      "sha256": "26e0d9986fc985fa76bb65a0b4a7013ad57e7a9bf54dedce0f6f1f9a61901da9",
+      "bytes": 812
+    },
+    {
+      "path": "scripts/test-automatic-history-ui.mjs",
+      "sha256": "b6aaa24c59fc8c0a12608c59bf46e1d83abdc393970b368296eb8a4940d115e0",
+      "bytes": 8673
+    },
+    {
+      "path": "scripts/test-autonomous-group-participation.mjs",
+      "sha256": "14ff2609c1b3bb813169f7f56e8f698d59a99ff6626d15e015864853bbaa8ba8",
+      "bytes": 29209,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "scripts/test-collaboration-presentation.mjs",
+      "sha256": "7eb4a1be4259c634ca536798924d9adf1e686d16e08588dff1a78329d3d7dabe",
+      "bytes": 10938
+    },
+    {
+      "path": "scripts/test-conversation-activities.mjs",
+      "sha256": "c1d8bc629989cd689b67e042386de2c33b306f742febcafe1a149d9a32f5bfde",
+      "bytes": 18924
+    },
+    {
+      "path": "scripts/test-conversation-rewrite.mjs",
+      "sha256": "4a4085f3515b6dad3cb7c40a49edb27d5175e79b85ad1e5474d71f90855ef16f",
+      "bytes": 11527,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "scripts/test-group-composer-ui.mjs",
+      "sha256": "15eb2b75ca1de7c967f74c85d84eaafd4d55b1a41b150a2b87ba2e30c66a715b",
+      "bytes": 4902
+    },
+    {
+      "path": "scripts/test-group-execution-contract.mjs",
+      "sha256": "37637d6b5ed5a9597b34b4250fa0a4124d6f6e0950cb5d9b9f026b215910cf6b",
+      "bytes": 13218,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "0f139ad150cae41e42e163fcdcd2cad6e11eb030dcd957de6ff177e8a4d5c909",
+      "adaptation": "schema5按内容预算接收更细验收条件，保留旧八项合同、完整条件覆盖和实际证据校验回归；schema5兼容规范十进制字符串条目编号，核对非法格式及数字原文优先，不放松覆盖和证据"
+    },
+    {
+      "path": "scripts/test-group-goal-lifecycle.mjs",
+      "sha256": "41f3b65b6e4286b9b946283a9ee6b8929cb9bdb2b874133ec358dea5b9bd264d",
+      "bytes": 31885,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "scripts/test-group-member-responsibility.mjs",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "sha256": "27d35260f31d36b13876dcfbcfc18411c70ccda78d758ac01f3b92bfbc5ef5ef",
+      "bytes": 30244
+    },
+    {
+      "path": "scripts/test-group-message-details.mjs",
+      "sha256": "4bfdb2a7eb10dd448662834b008b37eebe6a5b42e8cb91e5459820cbcd5d5b92",
+      "bytes": 12724,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "041abf5b3493f22235d6c6025cf4400b69794d202d9ab67cc56dbac56db0531e",
+      "adaptation": "断言沿用DSH已验收的气泡下操作与回执同排布局"
+    },
+    {
+      "path": "scripts/test-group-work.mjs",
+      "sha256": "718f372171619786bf489be126f24a497aeb33c4b3e9c99772546f588bed796b",
+      "bytes": 10626,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "3ff0913ee3571654b326910890a00e3adebc9079d9ad7aaf0ea5386abf62d062",
+      "adaptation": "保留DSH左侧成员栏；撤销稳定活动栏展示断言，恢复原时间线工作与审批入口断言；本轮未运行测试；按用户新要求验证实时及流式过程默认折叠，保留审批与手动展开回归"
+    },
+    {
+      "path": "scripts/test-message-paths.mjs",
+      "sha256": "c7ca856cfd9b6d77a40c77593bfbb281cb611a80bccc7adc841102fd165f05c3",
+      "bytes": 20871
+    },
+    {
+      "path": "scripts/test-question-navigation-ui.mjs",
+      "sha256": "b89c269f75271a0d5de37f3cf726c1e93cb826d4fc2e9e28fc90b2ef04d2b416",
+      "bytes": 10242
+    },
+    {
+      "path": "scripts/test-task-collaboration.mjs",
+      "sha256": "10624025c674f693c626c45ad9d49883b18613a2deb3ca006fe82499d6b50926",
+      "bytes": 13589
+    },
+    {
+      "path": "scripts/test-team-round.mjs",
+      "sha256": "0c4eca6c6a485cf90943c37da62169b4f110b8fd80093f102115c0056d34811f",
+      "bytes": 3986
+    },
+    {
+      "path": "scripts/test-team-studio.mjs",
+      "sha256": "154d932c648f993df91b3e42f5058006337df85981782ab951a399da9ee01c38",
+      "bytes": 29359
+    },
+    {
+      "path": "scripts/test-team-work-continuity.mjs",
+      "sha256": "259b62c8258c8f1f889c5728b261ae0312acf6f6711f3290058bb1c804227ff5",
+      "bytes": 17494,
+      "adaptedSha256": "1135c4d1fced2bfc4b724f0ac41bd49d3c4e7b7281fceeaa83b8cdfedbc91a96",
+      "adaptation": "旧coordinator fixture显式使用旧投递协议；新版autonomous由独立责任suite验证"
+    },
+    {
+      "path": "scripts/test-team-work.mjs",
+      "sha256": "67bad27213e4e7380843c60511872088da815eb2bec16da1840bb8f8a3b650c9",
+      "bytes": 21441
+    },
+    {
+      "path": "server/activity/normalize.ts",
+      "sha256": "adb63b45dadd3b1d59b36c6e875e7c249d656f2a7db4c9521048d974fe9356d8",
+      "bytes": 3835
+    },
+    {
+      "path": "server/activity/redaction.ts",
+      "sha256": "2bb9fdaf5a0d397f18b0f4624018bf7303d8aaa8119d07ee4f9d1d29d152e2e2",
+      "bytes": 2554
+    },
+    {
+      "path": "server/activity/types.ts",
+      "sha256": "2ae133ea5d9a460a1ca5d78ca05e995b6a780c091d35b0a278788be7b2ce5076",
+      "bytes": 2939
+    },
+    {
+      "path": "server/agents/types.ts",
+      "sha256": "61f4939e9730cefca8962598975e2adde7763dc72e9b036c096582b8a48b45bc",
+      "bytes": 14522,
+      "typeContract": true
+    },
+    {
+      "path": "server/attachments.ts",
+      "sha256": "c3a525abd74079039e7897f775e4ee054bccb33ee9f5def850f228664fb0ef64",
+      "bytes": 10651
+    },
+    {
+      "path": "server/auth.ts",
+      "sha256": "ed29adfb135a2b22e1758ad3be35431bcd29a44f9ce383a5e0cbe87d9cd2c544",
+      "bytes": 26874,
+      "typeContract": true
+    },
+    {
+      "path": "server/conversationNavigation.ts",
+      "sha256": "1ec9046944ce7060f87061f22b8649e85eff1ef0e88c1c0eb6ccbb653cca1db6",
+      "bytes": 5674
+    },
+    {
+      "path": "server/conversationNavigationTypes.ts",
+      "sha256": "957d933b3dd1bc3063ade590a92341bf5bcfbb168bc9d134fac7f3de8991f6dd",
+      "bytes": 687,
+      "typeContract": true
+    },
+    {
+      "path": "server/engines/claude/backgroundTasks.ts",
+      "sha256": "2d0c83afbe0845de2b5720184c5241dad93f9f7f6eb35a960253153cba61aa4b",
+      "bytes": 1508
+    },
+    {
+      "path": "server/engines/claude/result.ts",
+      "sha256": "046681e96c65d29c55e17a3a90cb4c0ebb01216bbb00428387146f0bed33835f",
+      "bytes": 5364
+    },
+    {
+      "path": "server/engines/claude/session.ts",
+      "sha256": "d615eacc2ca8cd82751407317036f840a4beecba0267be803bae33d0a84403a2",
+      "bytes": 28166
+    },
+    {
+      "path": "server/engines/claude/transport.ts",
+      "sha256": "1ec81e62361486cc74ce09ef0c030e9a5dd47721d8132800a7fc82829577c292",
+      "bytes": 2699
+    },
+    {
+      "path": "server/engines/codex/events.ts",
+      "sha256": "adbb2b1f4dfe3d9b25e34cd8edc751c45e1f5034153d845cc968c2194af3effe",
+      "bytes": 13460
+    },
+    {
+      "path": "server/engines/conversationEditService.ts",
+      "sha256": "15adb36b3b9fc0ac3a50ede89d80829dfbd0c11d876daed799b0967cc791ce64",
+      "bytes": 2870
+    },
+    {
+      "path": "server/engines/messagePathRoutes.ts",
+      "sha256": "3031cfa81ed3d54cb0831277d496d967032dbde60c2b126f1f5d766c7f8cbde9",
+      "bytes": 6876
+    },
+    {
+      "path": "server/engines/nativeInput.ts",
+      "sha256": "4505771791cad489e62e9367991156bce9384a74865c018ab5abd122edf9c1e3",
+      "bytes": 249
+    },
+    {
+      "path": "server/engines/nativeInteraction.ts",
+      "sha256": "56c2867d39b0cf6f1f443b1fb3a90a94659931ba84bc518b19369a9f89a72425",
+      "bytes": 8042,
+      "typeContract": true
+    },
+    {
+      "path": "server/engines/nativeTerminalLaunch.ts",
+      "sha256": "e1bbbc692a518931d55d55d2a66ee34cc9853d2a93c6dfea568508cc974c5ac7",
+      "bytes": 4603
+    },
+    {
+      "path": "server/engines/sharedContentTurn.ts",
+      "sha256": "d83c139feaa55ce778dd4c9158094914fc82d18022ae9411185e44be86122daa",
+      "bytes": 5642
+    },
+    {
+      "path": "server/engines/sharedReplyTools.ts",
+      "revision": "39ba3c5ee200bcaec78b81843450b565476b9b18",
+      "sha256": "daf1e1941cbda9cfc7a930f4bd948f03715dee1bafe81261bcc6b1ec19ab1ac7",
+      "bytes": 4083
+    },
+    {
+      "path": "server/engines/turnLifecycle.ts",
+      "sha256": "c41684121eea845ec91ea6a60f9d13766157ee3c9d1f323577e95ebba6fcef34",
+      "bytes": 8189,
+      "adaptedSha256": "eb4bdadc78ac5d28a1d143702b3f913086048b3a897499a2e66a80698fbd4117",
+      "adaptation": "Use proven consecutive input run IDs to exclude the following DSH turn, whose start precedes its input; preserve unclaimed continuation uncertainty."
+    },
+    {
+      "path": "server/engines/types.ts",
+      "sha256": "d05f957c6a0abc94e65501c1086462de97c8b21a5c8ea941bd8d9c93f590fea2",
+      "bytes": 1073,
+      "typeContract": true
+    },
+    {
+      "path": "server/index.ts",
+      "sha256": "e4c5f57963131271978336bb038fb7f0b8641bb60788b46f4f7a9e6cb22a23ad",
+      "bytes": 653251,
+      "referenceOnly": true,
+      "adaptedSha256": "422384449a7c1450e25f41aa4f61af87c0fc1f393783ebfcf865c6b2dae3659a",
+      "adaptation": "来源装配断言参考；保留DSH能力接线快照，并更新固定提交的研究回执压缩分支；不进入执行包",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/mcpConfig.ts",
+      "sha256": "27c39a8ee854e41f33440a62c20f3540909ca5122a7fcee5effc045f29b86ce1",
+      "bytes": 2949,
+      "typeContract": true
+    },
+    {
+      "path": "server/orchestration/timeouts.ts",
+      "sha256": "e5b8ba03e93a747d6747c04bb50f56d736376b95b1e6bc05cd6fc91b12b52bd0",
+      "bytes": 1801
+    },
+    {
+      "path": "server/pathBoundary.ts",
+      "sha256": "11f8b61a2feec29acdeb3f865e55e40c74bd20159035c0f60582effdf52b20ab",
+      "bytes": 1822
+    },
+    {
+      "path": "server/plugins/orchestration/readDependencies.ts",
+      "sha256": "24230435f837ce4eeaef9041e0ec876c5e3ba755dae04c95a07cc8474960fb3a",
+      "bytes": 4245,
+      "typeContract": true,
+      "retainedDeclarations": [
+        "WorkflowReadEvidence"
+      ],
+      "adaptedSha256": "fdcabf05fe0c786a628218ca5505197c00e724efee899ac93ddcaa3fed29eb2e",
+      "adaptation": "portable-type-contract"
+    },
+    {
+      "path": "server/plugins/orchestration/targets.ts",
+      "sha256": "ff7fb5cebbcea9a5a2dec407436e34a42b6d3a8e44debc65508c0d5fa9e43c7b",
+      "bytes": 19038,
+      "typeContract": true
+    },
+    {
+      "path": "server/plugins/orchestration/types.ts",
+      "sha256": "fc99e2d1af405b89648aa555b48cc29a18fed9801d7d7f707b0fd3bb1dd6d662",
+      "bytes": 8069,
+      "typeContract": true
+    },
+    {
+      "path": "server/processTree.ts",
+      "sha256": "f475291f5d8c50b963446fd606b02db639359b4b3ce9449b5e6fea3e2cf74555",
+      "bytes": 3158
+    },
+    {
+      "path": "server/providers/memberAdmission.ts",
+      "sha256": "6872bcd78dbae189050c0ec3b68df79cd76a71b58c0f63a4115d804962b065e1",
+      "bytes": 8214,
+      "adaptedSha256": "a15762d414b2954d871c85087bdbcb4be89ee9a9b44758df951b09cf3e6e8cdf",
+      "adaptation": "Member options include the actual DSH formal-reply web capability and unavailability reason; retain team capability contract；成员配置类型允许可移植头像标识；保持原模型、权限及连接验证合同不变"
+    },
+    {
+      "path": "server/providers/sharedMemberCheck.ts",
+      "sha256": "96cc9a6dc2bdebcf0fbb839ccc3f1eb08463ed498d97de2c32fcd4468fb8880b",
+      "bytes": 1345
+    },
+    {
+      "path": "server/providers/startup.ts",
+      "sha256": "dc0b41ad91bcc8aecbad4b2914704102ac48a1cc5815225efd4128af39e7058b",
+      "bytes": 2593,
+      "typeContract": true
+    },
+    {
+      "path": "server/providers/teamPolicy.ts",
+      "sha256": "fc2abdc99a35b2fcf4b0f8402403fa438ec3b5cffb5a9437688778e5febc8e65",
+      "bytes": 2817,
+      "adaptedSha256": "85bf2a7c2c69e5d470ac4404c2dd2c2728ed690cded39dead587793848e91538",
+      "adaptation": "DSH native policy declares enforced none/read/write workspace access; retain capability and runtime validation; natural-chat schema 5: contribution, capability and truthful result integration"
+    },
+    {
+      "path": "server/providers/types.ts",
+      "sha256": "81994cf7ebc49945a601c7d690ccc67193c218c35400dc13226aa6169a58b171",
+      "bytes": 1879,
+      "typeContract": true
+    },
+    {
+      "path": "server/runtime/types.ts",
+      "sha256": "9203ef01432c700df5d9fe62169ab3d3e018ed602d5106bec089ecadd1a364e3",
+      "bytes": 3425,
+      "typeContract": true,
+      "retainedDeclarations": [
+        "CliRuntimeId",
+        "RuntimeSource",
+        "RuntimeExecutionIdentity"
+      ],
+      "adaptedSha256": "a9fd24f7281174aa0e716060474a029acb4355a17797e8ae44e1aa712a1f2362",
+      "adaptation": "portable-type-contract"
+    },
+    {
+      "path": "server/runtime/workspaceExecutionCoordinator.ts",
+      "sha256": "9baa3790640f4ec10d812a49d31f0292dff34d4a79c3ac480c4ce1a170f37992",
+      "bytes": 5422
+    },
+    {
+      "path": "server/sessionInputs/submissionGate.ts",
+      "sha256": "f16fac5a4d932148627716fd57d11d6cd15ff2c44e435665539e8e32ae816ef9",
+      "bytes": 551
+    },
+    {
+      "path": "server/sessionInputs/types.ts",
+      "sha256": "3883e41fe955537d9dc7da258f00be0e921b012f0b1a371cbc886cb99e0203a2",
+      "bytes": 986,
+      "typeContract": true
+    },
+    {
+      "path": "server/sessionManagement/deletionPolicy.ts",
+      "sha256": "51d98c92e22ad297d50d14d2d8c524e27a7f37d7e019e4e42caf0bbe283fb39e",
+      "bytes": 1134,
+      "typeContract": true
+    },
+    {
+      "path": "server/stateStore.ts",
+      "sha256": "43cc91652aaa3d2472f3b41e2df02ef2a353423d3aaa399f9a91030bf6a1bfb5",
+      "bytes": 30080
+    },
+    {
+      "path": "server/tasks/collaboration.ts",
+      "sha256": "32f28cd158ea744229dc170071d7254b73e39f2500b2fc2fdd1035ac84f7f97e",
+      "bytes": 9209
+    },
+    {
+      "path": "server/tasks/collaborationExecutions.ts",
+      "sha256": "fb5685662bbb507f8efb1b285987102b77c19c8357819d4a21a517286a2d35bf",
+      "bytes": 850
+    },
+    {
+      "path": "server/tasks/collaborationIdentity.ts",
+      "sha256": "5665122ea810f4ff7eac80324bedaac9f732791f97b8f7325ec29bfa7e6fcbb6",
+      "bytes": 242
+    },
+    {
+      "path": "server/tasks/collaborationPresentation.ts",
+      "sha256": "27fe9c96983fe1cb1e73c97e3c8d032fa952e475312992fc94a2cd5137d0e297",
+      "bytes": 4449,
+      "adaptedSha256": "9233e8cc3c9999d6207f1f051cbe79ea433feb4755dacfe0906de3944a2fa89e",
+      "adaptation": "展示预览不参与原生终态推断，保留预览与最终回答的稳定视觉身份和时间"
+    },
+    {
+      "path": "server/tasks/collaborationRoutes.ts",
+      "sha256": "ca029f820b1949e8fc4545be51b517df9960994a5ad93ff99582009e0d53b28a",
+      "bytes": 54429,
+      "adaptedSha256": "4602d073f8fa9fbbadba900fef62a834408ec2efa797a49b9842693d963c0050",
+      "adaptation": "DSH capability snapshots and public message presentation; preserve queue/steer on ordinary room deliveries.；通用对话重构：新公开自动/讨论/交付入口统一启用版本化通用对话；保留显式私聊、each/one 与仅发布链路；性能适配：增加复用同一快照/时间线生成器的 bootstrap 读取；save 精确接收变更成员；DSH 可选持久接收后唤醒原调度器，默认来源派发行为保持不变。；恢复闭环R2：原请求恢复端口、版本与请求去重，宿主真实投递事实透传，复用现有tick及停止/编辑约束",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/tasks/collaborationTimeline.ts",
+      "sha256": "f291d2f5990044c976e96112fb92380b3e818f2bf50a7fa9eb8db82fdd84b1ff",
+      "bytes": 12116,
+      "adaptedSha256": "90702f7f6a4b6ebb20f5b1a096cd1c6ccf8dcaa759f5e3232b68939ef4f68ddb",
+      "adaptation": "通用对话重构：通用对话的真实公开正文与工作验收分离，未通过工程交接的正文可读但不充当完成证据；新协议公开发言的真实正文生成展示预览；终态移除预览并共用视觉身份，不进入共享上下文和完成证据; natural-chat schema 5: contribution, capability and truthful result integration"
+    },
+    {
+      "path": "server/tasks/collaborationTypes.ts",
+      "sha256": "32a656866000c5f564432d392087ce780f5bd801958279d386f1a9ec8c24c436",
+      "bytes": 4871,
+      "typeContract": true,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "8251c473a4210b22af99285f918fbc41d51aa1a33a6a733d9831beceb23a27c5",
+      "adaptation": "增加展示专用 preview 与稳定 replyKey；预览不成为正式结果"
+    },
+    {
+      "path": "server/tasks/context.ts",
+      "sha256": "2958f1126d90ef1a834b07dffb34199fb3f8ea104d5417ebfc3929dda9f06c18",
+      "bytes": 25356
+    },
+    {
+      "path": "server/tasks/conversationDecision.ts",
+      "sha256": "9ebcfe77aa3381fbfc5ed96d4aaf23f69bb2dadc76ee7efaeed70220b3ec7d33",
+      "bytes": 16999,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "71fd156800db3062cbd2ddbf4b0bf1cc58b796365a86fa4bd3d42fac6eb4582b",
+      "adaptation": "通用对话重构：新增通用历史协作快照类型；旧场景决策仅供旧协议历史运行"
+    },
+    {
+      "path": "server/tasks/conversationHistory.ts",
+      "sha256": "60bfaff7289e11d7ceaf65cf67fe8da0153d9e5944d9f71f4e22748f9928dc4c",
+      "bytes": 3645,
+      "adaptedSha256": "0fb11119547681205769e7a46aac16d0077d9ac8337bf26b12616b00f2c97335"
+    },
+    {
+      "path": "server/tasks/conversationRewrite.ts",
+      "sha256": "ab40d28e4106ed9704829c927559edace57e0471d2f4648c3127043d793a283c",
+      "bytes": 2564
+    },
+    {
+      "path": "server/tasks/conversationRouting.ts",
+      "sha256": "3817aee9d230ad186c17a6db0ff8195846c8c5dd9799f4758752edc5cc57996a",
+      "bytes": 13448,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "b5840c8de3000d3705e1a1dc13acdd92d8b08feaff7673b6bf8e6b1861bf34eb",
+      "adaptation": "通用对话重构：新消息初始化通用对话，跨消息控制复用同一持久化事务；旧记录维持原协议"
+    },
+    {
+      "path": "server/tasks/executionContext.ts",
+      "sha256": "095c03a94b584db08f7c8f4bd73d1f75b82a9056e1859c8bde19336308717f77",
+      "bytes": 4651
+    },
+    {
+      "path": "server/tasks/frozenConversationText.ts",
+      "sha256": "f5460724af04956d765afc2a9da216c2f1bd8de7a6183123bfb3331a11ac9ea0",
+      "bytes": 3594
+    },
+    {
+      "path": "server/tasks/groupBranch.ts",
+      "sha256": "038ac92f5cd99b263a9c3e449554054e4ae2dee377f635f3fbf99b91683bf621",
+      "bytes": 4920,
+      "adaptedSha256": "0d5fe1c7771efc011bdb769763912db8974fcd24d2c124b7d18510ceb63d7e84"
+    },
+    {
+      "path": "server/tasks/groupConversationEdit.ts",
+      "sha256": "5cc04c8d720e1c5d4d0ae1a55a468b74cb0779b57ba549f2d813da1d1052f495",
+      "bytes": 2601
+    },
+    {
+      "path": "server/tasks/groupConversationLifecycle.ts",
+      "sha256": "28b038b5f1163ace385e42fb22a3193ee5f7eb081edca91cbcbe4624299dc1bb",
+      "bytes": 22287,
+      "adaptedSha256": "948d49cb3782b57852eff056cbc1d4e90df7165d7e542b5707171fac52943d24",
+      "adaptation": "新版admission沿用来源责任生命周期；仅旧历史保留活动control优先判断",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/tasks/groupExecutionContract.ts",
+      "sha256": "8a850221bf79597f11ce69eb3dc72661028be19d14c0121baa070a0188aca5e9",
+      "bytes": 9818,
+      "adaptedSha256": "ee964508d3734d991193d3a324653ec6a370374e23adcbe71a362133a729cd20",
+      "adaptation": "通用对话重构：版本3继续复用既有权限、工具证据、独立工程验收与副作用重放保护; natural-chat schema 5: contribution, capability and truthful result integration；已登记执行贡献作为稳定验收引用；共同验收可跨原生项创建先后，保持不同成员、实际完成和证据校验；兼容规范十进制编号; V5复用已接收的独立检查关系，最终仍核对实际验收结果；按交接/执行阶段分离提示，旧调用保持原组合指导；V5显式区分项目变化与终端资源锁，纯检查不强制增派验收，缺省及旧数据保持原门禁"
+    },
+    {
+      "path": "server/tasks/groupGoalAssessment.ts",
+      "sha256": "66b1efb45ebd30cd237b18f53c80474250c68a3a47483305150d7078a29ded20",
+      "bytes": 2342
+    },
+    {
+      "path": "server/tasks/groupMessagePath.ts",
+      "sha256": "f19b1d0373fc5385f3a74201b9682ec0cae07832ae31477400d5543e8bde2823",
+      "bytes": 2381
+    },
+    {
+      "path": "server/tasks/groupParticipation.ts",
+      "sha256": "9bcaf19247ee9659a907cf886dc1fd923f206797aae4144b59e5c8132738b6ca",
+      "bytes": 20862,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "f7e2918e41a99fdefc12e504c22646f1ad30aaf7472b611ad889db2156ff1a89",
+      "adaptation": "通用对话重构：版本3接到通用生命周期；新消息仅关闭可选续聊，编辑仍使旧代次失效; natural-chat schema 5: contribution, capability and truthful result integration"
+    },
+    {
+      "path": "server/tasks/groupParticipationPrompt.ts",
+      "sha256": "5d6bc87819bb345388a162bef1700bcb98d613fabd1a5790a2a5684f79530061",
+      "bytes": 7025,
+      "adaptedSha256": "a5e0ec4709b4a2bfa73ad08e454dbbffa5b15ffa2319c1a71f2ae49f28f5968d",
+      "adaptation": "新版admission使用上游协议；仅旧历史保留活动控制快照提示及结构化交接",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/tasks/groupParticipationReply.ts",
+      "sha256": "2f4e33aedbec37abcc54040d6f3f851e963d02bdff86ee7c932474461ff4dcf9",
+      "bytes": 6491,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/tasks/groupParticipationTypes.ts",
+      "sha256": "1a65bc3b194a92d0a87e754a0ecdf0342d833a0574f682bb03bd1134a65ca65b",
+      "bytes": 3591,
+      "typeContract": true,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "6c73e7418222dbca1eb6718a1913b1dfc26110503c14bd5f5f08b1a332f766c9",
+      "adaptation": "通用对话重构：版本3通用状态与直接接话/纠正/检查点元数据合同; natural-chat schema 5: contribution, capability and truthful result integration; V5保存接收阶段的确切验收目标，不把计划当执行证据"
+    },
+    {
+      "path": "server/tasks/groupRequestAdmission.ts",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "sha256": "380f86fee41b57c2ab7816e9cb01271bb19b2ecd9e33bcb1d6d98a015757dcfb",
+      "bytes": 8256
+    },
+    {
+      "path": "server/tasks/groupResponseObligations.ts",
+      "sha256": "cec6dc7a3e0ac8205bdc0eccf6e742c06100d221d89fdfe8d221d11737afd6c5",
+      "bytes": 11293,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "a8ae41a0086af71d613964ae58a1c8ccce8780f209ac80645982805ebe1adb18",
+      "adaptation": "通用对话重构：版本3个人责任按真实正文、实际调查与执行证据判定；受阻与交接失效不充当完成; natural-chat schema 5: contribution, capability and truthful result integration；按明确贡献key关联同伴实际工程，局部核对不替代完整阶段；保留旧无歧义单步责任兼容; V5按同源实际完成证据结清反馈，保留失败/未知及用户门禁"
+    },
+    {
+      "path": "server/tasks/historyTool.ts",
+      "sha256": "d681d06947630736f7bfc9c31a39a23af7b02ce537eb1a8b372de25b0defe539",
+      "bytes": 1572
+    },
+    {
+      "path": "server/tasks/memberPreflight.ts",
+      "sha256": "ca94a4f84f99930ff372f39b482d0f55fbc01bd62d6b74c984dfc2696a3480d6",
+      "bytes": 2801
+    },
+    {
+      "path": "server/tasks/messagePaths.ts",
+      "sha256": "8246be1b02648b4cd0ad0b4af271be42e1fc480d400aedb62477db99b2903987",
+      "bytes": 2749
+    },
+    {
+      "path": "server/tasks/roomContext.ts",
+      "sha256": "644001f6b2075a1a4d04239d251b7cd570b32dc02d1bd5e9e60744a7212b682d",
+      "bytes": 958
+    },
+    {
+      "path": "server/tasks/roomDelivery.ts",
+      "sha256": "45a91c9f4f1531b85e4cab943243789ddbea26ab227e77341e57b2292b0d1cdc",
+      "bytes": 7841,
+      "adaptedSha256": "c62a16d4a5152ec5ab29501c8e17cb0d6795a1b0b8dc117646b6cfbaeae281c4",
+      "adaptation": "Honor explicit steer for busy each/one recipients, prioritize over queued work, preserve exact receipts; reconcile newly proven negative terminal evidence without replay."
+    },
+    {
+      "path": "server/tasks/roomInputs.ts",
+      "sha256": "306f79e1a2ceefbdebe81434b33ea84435e52055bcba5ec9c6bc6130bc22b2e8",
+      "bytes": 1356
+    },
+    {
+      "path": "server/tasks/roomMessage.ts",
+      "sha256": "7be054603e2b3a26db66db1e019e99ee308144e9298b61023611515dd37e05e1",
+      "bytes": 11844,
+      "revision": "39ba3c5ee200bcaec78b81843450b565476b9b18"
+    },
+    {
+      "path": "server/tasks/routes.ts",
+      "sha256": "4615d195a36529f51668100942f04185300b558ee5c602f188cde07fc8ac75fa",
+      "bytes": 11925,
+      "typeContract": true
+    },
+    {
+      "path": "server/tasks/sharedContentEvidence.ts",
+      "sha256": "ef4e172707256c6bfcc1560c4d911a9c4ead8895152cf05828b95e3b8657ca07",
+      "bytes": 1740
+    },
+    {
+      "path": "server/tasks/sharedReplyEvidence.ts",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "sha256": "18e8e3a07f21429b24f29c1698def2b4f762e72c53e45e83e9fa64fd5d0e2f67",
+      "bytes": 971
+    },
+    {
+      "path": "server/tasks/sharedSessionTurn.ts",
+      "sha256": "64b888ee120397c3168e9c50f7606b1ef645a8efe2dbda4b0cd7f3c562224cf1",
+      "bytes": 5360
+    },
+    {
+      "path": "server/tasks/teamActivity.ts",
+      "sha256": "71c0aaeba1707e82c6b6caf5d9c3dd088807efb7b50d5a20fed1312e3115a0ec",
+      "bytes": 26017,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "39994adaff1770df98ee930c33aa3523c5a315c172a8406a5971bc1ff3b7a881",
+      "adaptation": "；新增可选逐输入inputContextEvidence，仅冻结提交时实际上下文来源，不派生授权或完成；恢复闭环：保留旧提交栅栏兼容停止/编辑，增加独立尝试与原生投递事实，已知投递按结构化事实恢复，调用数仅计已接收请求"
+    },
+    {
+      "path": "server/tasks/teamActivityDispatch.ts",
+      "sha256": "64c27366c119faa966f2b365a2c967044323d52d9a818b0a9632f325c5159e12",
+      "bytes": 14678,
+      "adaptedSha256": "1a25b8be78e45706033c0521350a6fe90d82e853a63d8bd13cfbb9da2f412ec8",
+      "adaptation": "；已结清历史退出调度扫描，保留迟到原生回执、运行项及尚未应用的控制；私有历史控制仍在有界修正时延续已有语义接收检查点，先收集在途结果，不提前派发旧后续或新公开贡献"
+    },
+    {
+      "path": "server/tasks/teamAgreement.ts",
+      "sha256": "1cf142259c0993e345b69a5adee8149d7c895b2450754bfc28db61033ec9b304",
+      "bytes": 12319
+    },
+    {
+      "path": "server/tasks/teamDispatch.ts",
+      "sha256": "fad192a4aa12e2b6de541c6a05ee1a3282388c64dc179755e339405c20bce48e",
+      "bytes": 5224
+    },
+    {
+      "path": "server/tasks/teamHandoff.ts",
+      "sha256": "b9b8b5536eda1a241384322958dec396d276600b9fff3fe75d96341edb2960f4",
+      "bytes": 2580,
+      "adaptedSha256": "850dfbbfd4cbdb07e91d60a41f40e6b5fbdfe49951057d3097ddaf66f13a6fa1"
+    },
+    {
+      "path": "server/tasks/teamIdentity.ts",
+      "sha256": "022463daf773393bb315ac5e7f213465f2df354f8877e4940190696b8ae2cb5a",
+      "bytes": 1415
+    },
+    {
+      "path": "server/tasks/teamInputContext.ts",
+      "sha256": "87e81df8ad54db1bd6882418843ad09969034f9399e048dbafe4d607b6cfd26e",
+      "bytes": 1133
+    },
+    {
+      "path": "server/tasks/teamPermissions.ts",
+      "sha256": "ffb8e1c9e51cf8787de524d8b90ebc477bc545f1a220f70f81eae60274109194",
+      "bytes": 2569,
+      "revision": "39ba3c5ee200bcaec78b81843450b565476b9b18",
+      "adaptedSha256": "46ac019be91ee4142cbba52d53aa48db41de2a9e1681894a2858c9451a7c3edb",
+      "adaptation": "通用对话重构：通用消息接收与限制说明保持无工具；正式回应保留真实联网能力"
+    },
+    {
+      "path": "server/tasks/teamRound.ts",
+      "sha256": "5f18f39e83dcd170e25c6f7ecdeb342218b72d71a68d48b32c14fc145cbd5c5f",
+      "bytes": 6813
+    },
+    {
+      "path": "server/tasks/teamTurnReceipt.ts",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "sha256": "1fecd536a78151dcda10692b9131d75ae7d1d1107934689cafc1f52dd75425a9",
+      "bytes": 1107,
+      "adaptedSha256": "f962e37c83542357f877735aac1f8470230603617cd33dc1e02c3cf89a65970e",
+      "adaptation": "DSH host adaptation; natural-chat schema 5: contribution, capability and truthful result integration"
+    },
+    {
+      "path": "server/tasks/teamWork.ts",
+      "sha256": "143b707dd53b64fcaad4070495480571cb52a221c7e8ccc7fe70a44c84f9a695",
+      "bytes": 42772,
+      "adaptedSha256": "ad14440685c523d0d7025ddbe1f97d589ae57b1b9d64e4e46bc18570378d9ab8",
+      "adaptation": "保留内部JSON不公开和旧历史control结构化交接；新admission直接使用上游合同；通用对话重构：通用语义入口绕开旧场景分类和活动提示，保留完整用户目标、不套用旧关键词删除；统一工作项、计划交接、提示与安全重试；保留旧协议; natural-chat schema 5: contribution, capability and truthful result integration；schema5普通成员发言复用真实材料与约定，按实际贡献区分聊天与工程输入，工程合同保持完整；工程图校验使用事务内贡献关联，提交时冻结已选上下文来源；权限、独立验收及原有控制保持；schema5沿已接收贡献key解析唯一执行成员，省略重复member不触发修正，冲突与无来源仍拒绝; 完整贡献ID与短key统一解析为同一已接受身份，省略task仅继承确切原贡献目的",
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "server/tasks/teamWorkControl.ts",
+      "sha256": "b2480bddaaa300989d5021de474986d2d97bbd68a1aaf65aedb594759b1e25f2",
+      "bytes": 6160,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "f6a61071dbc3dcd49ba1364bf77bdc9fa6883cdd3e38a64088927457cd69a17f"
+    },
+    {
+      "path": "server/tasks/teamWorkDispatch.ts",
+      "sha256": "47bb3fa2eded76067ea2cf9d553a3e032e1fd76797d29ae35628a86181f57071",
+      "bytes": 23104,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "47ec9de9fbb364a2aea229d5d1648ba24928e3d6cf093f1325bc0001e7615d1c",
+      "adaptation": "通用对话重构：版本3接入原生并发派发、独立快照与精确回执；权限限制交回模型说明，实际工程未验收正文保留且不重放; natural-chat schema 5: contribution, capability and truthful result integration; independent native admissions run concurrently after durable claims, retaining dependency and stop fences；恢复闭环：保留旧提交栅栏兼容停止/编辑，增加独立尝试与原生投递事实，已知投递按结构化事实恢复，调用数仅计已接收请求；恢复闭环R2：原请求恢复端口、版本与请求去重，宿主真实投递事实透传，复用现有tick及停止/编辑约束"
+    },
+    {
+      "path": "server/tasks/teamWorkRequests.ts",
+      "sha256": "3898a74aa370f637087ce205fb3c0f5b2002e55e6e99eea871ccb5803e7ba210",
+      "bytes": 4665,
+      "adaptedSha256": "9eda658bdc3ab0a3c15db5af72be7fded1f918e8860657c2958f01174296f939",
+      "adaptation": "通用对话重构：通用重复协作只限制同时未收束工作项，已完成历史不耗尽待办容量; natural-chat schema 5: contribution, capability and truthful result integration；工程交接继承已接收贡献前提及用户等待，稳定key复用包含元数据的执行项，校验虚拟贡献与实际执行合并图；执行项增加来源元数据后仍计入原48项未结工作预算; 继承已接收验收贡献的全部目标和前提，避免重复创建检查"
+    },
+    {
+      "path": "server/tasks/workRounds.ts",
+      "sha256": "96aa88d05e575d213e33347827da71ef71047df116be828113edcdee10d35cad",
+      "bytes": 2883
+    },
+    {
+      "path": "server/workbench/sessionSummary.ts",
+      "sha256": "17be4280cea081862635bf17a0e43c78fe76136938155812dbed0d340c35f2f5",
+      "bytes": 679
+    },
+    {
+      "path": "server/workbench/types.ts",
+      "sha256": "817eaf50819550fca387385ed3eec7cdd41d945824ec8889ead10a06f92b3290",
+      "bytes": 8562,
+      "typeContract": true,
+      "retainedDeclarations": [
+        "SkillPolicy",
+        "SkillPolicies",
+        "ExecutionMode",
+        "TaskFolder",
+        "Workspace",
+        "Message",
+        "SessionStatus",
+        "PendingInput",
+        "Session"
+      ],
+      "adaptedSha256": "23075eed6b8b9605f6ce3fa2639de553c4249df95f73a41c4dbc4c265a7b4944",
+      "adaptation": "portable-type-contract"
+    },
+    {
+      "path": "src/agents/types.ts",
+      "sha256": "ecb28f1fb9099169dfb6eab26c2cb4e1b16a2b8c0d4f2f3c013d0a0243aebe9b",
+      "bytes": 1952,
+      "typeContract": true
+    },
+    {
+      "path": "src/assets/brands/claude.svg",
+      "sha256": "aef68a9c94bdbb26485c7bcc79c94ccc9d798b4f17d20a9019d7932598dc5c1b",
+      "bytes": 1922
+    },
+    {
+      "path": "src/assets/brands/deepseek.svg",
+      "sha256": "28c20d3d9c47818b6a581f0744773dc0e8df1141dea3cbc247a6a0f62271b46b",
+      "bytes": 3639
+    },
+    {
+      "path": "src/assets/brands/openai.svg",
+      "sha256": "730508e7487d4e4ba758bfcca3e4cdfd31953938efad6d506acd502858559db3",
+      "bytes": 1571
+    },
+    {
+      "path": "src/branding/ProviderIcon.tsx",
+      "sha256": "0f57c35cc3e0a44577a5f35673efc5fe99baa8b5208713b57b2efa10eaea0a20",
+      "bytes": 1359
+    },
+    {
+      "path": "src/chat/NativeConversationControls.css",
+      "sha256": "57198be1ed755ec12bfc234fe9cb8c5c35a3167e308d9d38fc9068641cd9e764",
+      "bytes": 3516
+    },
+    {
+      "path": "src/chat/NativeConversationControls.tsx",
+      "sha256": "0529aba3a90bdc30ea6acdf23641e7a04966c67882f3038c57beb7f50d02bad8",
+      "bytes": 10329
+    },
+    {
+      "path": "src/chat/pathRequests.ts",
+      "sha256": "fbe9a7d5c56bdf2efb9827dc1de81262fea108c28db0ca7a5152329cca9ba35c",
+      "bytes": 771
+    },
+    {
+      "path": "src/chat/types.ts",
+      "sha256": "41edf6d75985b9fcc20ea28940363e46f4887aa48da4762b3a64bc1491849256",
+      "bytes": 1178,
+      "typeContract": true
+    },
+    {
+      "path": "src/collaboration/GroupMessageMeta.tsx",
+      "sha256": "33d1696c91447c391de894c72ebd0a4b19d2bf4094973f8ed1d93613ff7cd2df",
+      "bytes": 3131,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "b99118d6c3e86417395595dc0c3a38e8437c42e5c6b8f4466442f13268c24933",
+      "adaptation": "保留成员头像同行回执；成功控制用关联标记，普通点击仍打开原生成员会话；保持恢复入口可重新展开，按真实状态展示成员与回执；保留回执的悬停和键盘聚焦状态提示，展开详情时收起重复提示"
+    },
+    {
+      "path": "src/collaboration/GroupReplyActions.tsx",
+      "sha256": "2864858f8845f5ae545fac74151876f7c1e7e9693e5c12a5e884080480bd9e2e",
+      "bytes": 2530,
+      "adaptedSha256": "f5f7250abdb2164676df91606963500bfd077176a30cf38f1103912b065a4bf9",
+      "adaptation": "Show temporary copied feedback only after clipboard success, handle asynchronous failures, and clear feedback timers on unmount."
+    },
+    {
+      "path": "src/collaboration/GroupWork.tsx",
+      "sha256": "0922d2c9b49187ee40ed4a14512fa8073c94c6d89c2be820e2605571c124543e",
+      "bytes": 4865,
+      "adaptedSha256": "4afe36da1d39cc35d71a0ac4b1db82069ca72bc740775a625c17436400d35221",
+      "adaptation": "Disable the existing activity filter toolbar in group work records via showFilters=false; preserve the original disclosure and activity rendering pipeline.；正文使用字素分批平滑显示，预览期间隐藏答案操作，保留原工作记录；群聊流程默认折叠，标题显示当前活动类型并保留显式展开选择；保持恢复入口可重新展开，按真实状态展示成员与回执；长回复作者定位、独立新回复计数及长正文折叠"
+    },
+    {
+      "path": "src/collaboration/MemberConfigurationForm.tsx",
+      "sha256": "deea5983a6f2601445f10c5e0d8561c4ebe3c3469a8b7b231c0937c3d4e1f462",
+      "bytes": 11406,
+      "adaptedSha256": "21d0c573d9b3224255a8fb6d7717763050ae01ff381b7e6832237b59450066fb",
+      "adaptation": "DSH wording distinguishes formal-reply web access from user-saved engineering grants; retain capability-aware configuration and verification UI；中央成员配置支持新建/从预设添加、独立草稿、DSH实际模型思考强度、头像选择和预设管理，沿用原成员接收验证及保存链"
+    },
+    {
+      "path": "src/collaboration/TaskCollaborationPanel.tsx",
+      "sha256": "e702b20e56c07fad94eb4b5519fe971cdc1dd3d37396a1eaf9f7187725d0ebde",
+      "bytes": 24200,
+      "adaptedSha256": "96333a08c48a4d392b3caf04b6b13476f1b576589bebb28fc37bd17ddf6e9b82",
+      "adaptation": "Preserve DSH group container and native member navigation; add optional member rail, shared member/user avatar renderers and membership callback; keep the original configuration form with accessible drawer focus management; report failed clipboard writes.；通用对话重构：保留既有UI适配，成员状态按实际群聊工作投影；模型技术失败提供可关闭通知、记录与受保护重试；DSH嵌入式群聊可关闭旧活动控制条，成员图标与文字共享同一展示状态；DSH可选统一右侧成员中心合并阅读筛选、配置、原生会话和增删入口；配置卡独立打开并共享成员头像，保留原通用面板及执行逻辑；统一显式提及、收件范围、发送守卫与临时草稿恢复；提及候选跟随光标并支持键盘，整理发送方式、文件引用与编辑影响提示；移出成员需确认，保留原生执行约束，并显示失败反馈；保持恢复入口可重新展开，按真实状态展示成员与回执；最近引用文件复用既有工作区校验，重新引用可替换原文件选段；输入框上方的工作状态折叠为成员头像和状态图标，详情可展开"
+    },
+    {
+      "path": "src/collaboration/TaskGroupComposer.tsx",
+      "sha256": "33381b463d1c944aa5728b71dffc8db03d665a880e3ffb65df4d682c3264411f",
+      "bytes": 13569,
+      "adaptedSha256": "3f2c5d7cf6dfb6f0f6e1e472a5b59c4064b57a47b18f648d515d9d2e197dc73e",
+      "adaptation": "Reuse optional member avatars in mentions and recipient selection; remove the redundant mention label and identify the default public audience preview for host styling without changing delivery semantics.；统一显式提及、收件范围、发送守卫与临时草稿恢复；提及候选跟随光标并支持键盘，整理发送方式、文件引用与编辑影响提示；最近引用文件复用既有工作区校验，重新引用可替换原文件选段；从发送设置进入共同约定时保护原草稿和可见范围"
+    },
+    {
+      "path": "src/collaboration/TaskGroupTimeline.tsx",
+      "sha256": "6ea2606bec420cd8bfd0d1770d3dc7a2a9ede04542d7c0dff918ac6badc68988",
+      "bytes": 16810,
+      "adaptedSha256": "a988a90f69af401a9a86e855f31fa20f0dd26807a1294b2e49d21aecf2992ae1",
+      "adaptation": "保留DSH头像、用户气泡操作与回执同排布局；按用户要求撤销稳定活动栏和运行中条目过滤，恢复原时间线工作及成员状态展示；用户操作与成员回执统一焦点显隐；预览转正式答复复用同一视觉行，新消息动画不重播历史；长回复作者定位、独立新回复计数及长正文折叠"
+    },
+    {
+      "path": "src/collaboration/TeamActivityBar.tsx",
+      "sha256": "0b1aa779a4f6ffc4bcb7948aa44f0a88876a398994f9e0be00324a19384a430b",
+      "bytes": 7738,
+      "adaptedSha256": "0971e3d0e2ab26063ba2667e502dbe08d230e5b8daa3cd0d95ead795da5c9e23",
+      "adaptation": "Expose activity state and accessible labels in the compact rail; add an icon and text wrapper to the existing delivery action without changing its behavior.; natural-chat schema 5: contribution, capability and truthful result integration"
+    },
+    {
+      "path": "src/collaboration/TeamApprovalInbox.tsx",
+      "sha256": "6c4c916f5cd65c800ffa0c97741c17c38ac29ddee063068dd90eb6e1871e09b4",
+      "bytes": 2036
+    },
+    {
+      "path": "src/collaboration/TeamRoundCard.tsx",
+      "sha256": "348365f4b97176504dee10ccfbcb01cd6395bd018e38ed5b12f65ca070deb29b",
+      "bytes": 3683
+    },
+    {
+      "path": "src/collaboration/collaboration.css",
+      "sha256": "4f3d0466c389eabf924dd8c48fd8dad33f387478d38900766677f7d3a035ce99",
+      "bytes": 37520,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a"
+    },
+    {
+      "path": "src/collaboration/composerSizing.ts",
+      "sha256": "91c6977bb06eec319dcd30aae847754f425c10623c36d884ac7085cb70bac718",
+      "bytes": 681
+    },
+    {
+      "path": "src/collaboration/memberAdmissionFlow.ts",
+      "sha256": "1242523b9064f4c6f2396e4820174d82610699f8d3300c55d5ce8bc6a38a432b",
+      "bytes": 851
+    },
+    {
+      "path": "src/collaboration/messageReceiptModel.ts",
+      "sha256": "53f900c876d95d2df1eb3abf7019d853af700b6c7cca9cab8d9324292f3d97ca",
+      "bytes": 12089,
+      "revision": "2e1cab175e5062818bcb48706a6ffd70fdaa602a",
+      "adaptedSha256": "7de24893073d48239bc1855d3d7f497836b0a4e5707db7aba7b4ce523b1390fb",
+      "adaptation": "共用只读回执投影；真实控制效果与新回答/旧历史分离；可选接话显示阅读判断，不冒充已接受的本人回复"
+    },
+    {
+      "path": "src/collaboration/teamActivityPresentation.ts",
+      "sha256": "2b289d4d7425801c4794375123df4a127c5ca7c1e7a2d50e8f877f68af9317b3",
+      "bytes": 4650,
+      "adaptedSha256": "1a44ba5e6a592a2f56fe3510a526629650ad2c585dd998f056f8a49823f46c85",
+      "adaptation": "通用对话重构：从活动与消息协作统一定位成员真实待办、执行和受阻；原生completed不再独立显示群任务完成；统一成员展示状态与文案，保留原群聊工作优先级"
+    },
+    {
+      "path": "src/collaboration/timelineModel.ts",
+      "sha256": "d695b21081667fec415e07df7d8480fc337bd34d4a9f97610c5e6214e4e8b5c1",
+      "bytes": 9717,
+      "adaptedSha256": "a148d938946f034b8723b30c8d95377922f87db15c5764f30be686ee25341ed1",
+      "adaptation": "预览复用回复视觉块并关联原工作记录，最终回复沿用 replyKey，预览不算已回复；统一显式提及、收件范围、发送守卫与临时草稿恢复"
+    },
+    {
+      "path": "src/collaboration/useActivityDisclosures.ts",
+      "sha256": "0349a74f454dbc5e47c5cea403f04930b36f2b66db483a30ec1db1b3d9d8ed7c",
+      "bytes": 1699
+    },
+    {
+      "path": "src/collaboration/useCollaborationScroll.ts",
+      "sha256": "ea5257fba0e13c0d8236e90039611d6be52f8a397abf9dba7088d4e0e9cf39a7",
+      "bytes": 171
+    },
+    {
+      "path": "src/collaboration/useTaskCollaboration.ts",
+      "sha256": "c0b8e54466de5f9f8496b00d86e6dfb4dc86116e5a5542d7712d8d300dfcb3c7",
+      "bytes": 8649,
+      "adaptedSha256": "bc3e8f53e20b92efb146542299efa6405f30c5aa3b7f189f303113e5abebc74c",
+      "adaptation": "性能适配：已知任务跳过 lookup、组合读取、最近150条/12来源展示缓存、限定群/成员事件刷新；保留代次、修订、隐藏记录、分页和请求清理。"
+    },
+    {
+      "path": "src/collaboration/workPresentation.ts",
+      "sha256": "19bc6e49032ef1bcb95f5d82102ae5559f6f0db19cabd40be1516ab32e5d90d2",
+      "bytes": 2999,
+      "adaptedSha256": "3ba0ac2590adf7ff9418f13807b8093bb18863158f95d4a85428d14b1389fcb5",
+      "adaptation": "允许群聊选择不自动展开实时日志，原调用默认行为保留"
+    },
+    {
+      "path": "src/components/ActionMenu.tsx",
+      "sha256": "5ccb661ec018e73ace2e074e76d0932a4ae6f96848e6acd809d8c3e2277cc237",
+      "bytes": 4797
+    },
+    {
+      "path": "src/components/ActivityRenderer.tsx",
+      "sha256": "5ed19184f10b65abe9f5b24beeecd73e3ca058ee26a1731f6ddf6598832c01ba",
+      "bytes": 2664,
+      "adaptedSha256": "727eaeb3df33aeb068fff83382de6b640f480f3c7ab3313390857fe9348d04d2",
+      "adaptation": "群聊未知活动摘要显示其他活动，原始字段保留在展开详情"
+    },
+    {
+      "path": "src/components/ActivityTimeline.tsx",
+      "sha256": "f99743c3db35adddfd3869ee436a66204afbeb76cb44757d947d0a1ce8387bf7",
+      "bytes": 22240,
+      "adaptedSha256": "687f97be3debfea95034ff7443448a782a50e3912c09bffdfec860b5baf14d98",
+      "adaptation": "将活动类型摘要选项传入原活动渲染器，保留分组与明细"
+    },
+    {
+      "path": "src/components/AgentActivityEntry.tsx",
+      "sha256": "713ed430b1a839e4ed4ac675f993379338719951a5ee55a9a6df87827cee477a",
+      "bytes": 16381,
+      "adaptedSha256": "a022124f75a542357373f1238ce4c88c32d134e33683d09bc2440267a53746c2",
+      "adaptation": "群聊活动摘要仅显示类型，明细仍保留真实命令和输出"
+    },
+    {
+      "path": "src/components/AgentConversation.tsx",
+      "sha256": "d80610edc21894a5b8d7aaff82fba07ce3c3266500640470e0a8a679af19f90b",
+      "bytes": 8172,
+      "adaptedSha256": "8da27b3ddaef918347d387ec72805b2b8d6d971c959932ea61723c7ec8c86d8b",
+      "adaptation": "转发群聊简洁活动摘要展示选项"
+    },
+    {
+      "path": "src/components/AgentPlanView.tsx",
+      "sha256": "d6257e5ddc4b8f491dd4ab032c5b218340afba403bb30a105d5239f1ae8295fc",
+      "bytes": 2771
+    },
+    {
+      "path": "src/components/AgentWorkProgress.tsx",
+      "sha256": "7fe69e9b3f87e705ec20f07563a7b90b6055ca5d8e36cd5ecb7b6806e93a33d3",
+      "bytes": 2026
+    },
+    {
+      "path": "src/components/AssistantReply.tsx",
+      "sha256": "68c71d6df2fb9062d3b5c3b3e2c586b3b6680acc9d2765f2abaf2ebf6624d4bc",
+      "bytes": 1349
+    },
+    {
+      "path": "src/components/DeferredContent.tsx",
+      "sha256": "9a6134fa543ceb7bacad43ce35019bba1be899eb294bcb750efbb148fa1b2e44",
+      "bytes": 1960
+    },
+    {
+      "path": "src/components/LazyMarkdownBody.tsx",
+      "sha256": "bf77acf24c90c0ec7fce46379a9e97ce7be0115a83f8d61ca48381ed4bfa4e94",
+      "bytes": 1128
+    },
+    {
+      "path": "src/components/MarkdownBody.tsx",
+      "sha256": "24cf607f2aff8c5324eac6889e35930abb33511059248693e811604e42d84eca",
+      "bytes": 15486
+    },
+    {
+      "path": "src/components/MathFormula.tsx",
+      "sha256": "0d425a705ed78d5ffa6d33f0581eb018ae1d05e1bc46415a75503ce1b902ae78",
+      "bytes": 2501
+    },
+    {
+      "path": "src/components/activity-progress.css",
+      "sha256": "7d27c6b6fdfdd3d959ef71ebbaa33f96bb6749ccff86646d7eeec4a2c1cbb4f3",
+      "bytes": 1308
+    },
+    {
+      "path": "src/components/activityModel.ts",
+      "sha256": "50243d2b03139d9c70187f4b0e9b407c25d0b20fd62dd433251ef818c5902719",
+      "bytes": 22202
+    },
+    {
+      "path": "src/components/activityPresentation.ts",
+      "sha256": "6c4a3ca2d385b0a8518537ec95d6fb55726a1041a35d2870ec07a643b7ab71e1",
+      "bytes": 8893
+    },
+    {
+      "path": "src/components/messageActivityLog.ts",
+      "sha256": "3ad9653494e8c8a423ca18d663193286bc31514136a24512f58e30517ce8bbed",
+      "bytes": 2805
+    },
+    {
+      "path": "src/conversation/AutomaticHistory.tsx",
+      "sha256": "10aec048c72d44e1a46de426c9b575257c2516c2473dd5864c650ccf9cb56fc9",
+      "bytes": 4354
+    },
+    {
+      "path": "src/conversation/ConversationNavigator.tsx",
+      "sha256": "393ce0ad3e391151c39c05b33e34485bd4a27ebc873f2848bcc2f6371390b91e",
+      "bytes": 12745
+    },
+    {
+      "path": "src/conversation/history.css",
+      "sha256": "93efb71f1e1f41531bcdc82adbfb5b58f5e4713947011b38aeea86ed8d2366d6",
+      "bytes": 891
+    },
+    {
+      "path": "src/conversation/historyReader.ts",
+      "sha256": "7490e8651931952e0112868f18848fb8b3f77d3aef323b218d8a42e7e144c424",
+      "bytes": 2261
+    },
+    {
+      "path": "src/conversation/navigation.css",
+      "sha256": "b1dc4096caab0622bc7031ff45cd240f425ac7023feb9d34a7895a41089aa567",
+      "bytes": 5926
+    },
+    {
+      "path": "src/conversation/navigationError.ts",
+      "sha256": "073598607c44cd78cbf5a13d4457aa45497d96f7681d6b629826282266837958",
+      "bytes": 368
+    },
+    {
+      "path": "src/conversation/reading.css",
+      "sha256": "31a3cddbfab3be720b9ae004c93c60d4f6e0350243bf3d6c5db09e426a9da763",
+      "bytes": 3215
+    },
+    {
+      "path": "src/conversation/readingPreferences.tsx",
+      "sha256": "4e9fda9d9db984e0dca7241750de41412ede145435acb5befb1956138050a43b",
+      "bytes": 3310
+    },
+    {
+      "path": "src/conversation/useConversationReading.ts",
+      "sha256": "f5b8b01523afbcd70e42a9e6b0037874960e39a0f1d16bb8466a26883c80d45e",
+      "bytes": 5455
+    },
+    {
+      "path": "src/conversation/useConversationScroll.ts",
+      "sha256": "19ddd162ef7582d17efa842ebadb005d5a727aa9480b8d5e734f6e839674777f",
+      "bytes": 10848
+    },
+    {
+      "path": "src/conversation/useConversationVirtualizer.ts",
+      "sha256": "80f5d73b2100b18576cbb55733889fe764d9d247055b8fa08e0a0d065066d844",
+      "bytes": 2689
+    },
+    {
+      "path": "src/conversation/useHistoryReader.ts",
+      "sha256": "0d1e7e7eeeef4a158c85d24a56ac260266ec287464fec567721ddc3e2ddb4960",
+      "bytes": 912
+    },
+    {
+      "path": "src/design/conversation.css",
+      "sha256": "bce35a6f83fc284012e9efee970f8678a8f67df5fa1974cc2c161c33b648bcb9",
+      "bytes": 42927
+    },
+    {
+      "path": "src/design/document-preview.css",
+      "sha256": "3dedf80d8ce8d03264ff181e9d4a5d5338a19ce97d88aea17b5fa891aaeedaf2",
+      "bytes": 5533
+    },
+    {
+      "path": "src/design/group-composer.css",
+      "sha256": "123ebf7904b4b67d664a35303ca049f60817338d423067891a33e8cd29f58eb4",
+      "bytes": 3395
+    },
+    {
+      "path": "src/markdown/localFileLinks.ts",
+      "sha256": "2c2d9be64c383e046e18a8c8a2d23420da8bec76e8b300aac8e4e0bd57e3d013",
+      "bytes": 1694
+    },
+    {
+      "path": "src/markdown/markdown.worker.ts",
+      "sha256": "235ce07954b669a7fce225f20fdd712c39fdcb2fb5281ecaa8125734e589d17a",
+      "bytes": 1305
+    },
+    {
+      "path": "src/markdown/markdownPlan.ts",
+      "sha256": "f2f2fafc5f82938ed44e753e8eaaca834a00534d19d18471618eae6cb46ce465",
+      "bytes": 6565
+    },
+    {
+      "path": "src/markdown/markdownWorkerClient.ts",
+      "sha256": "25cb614ebd15c0d6d41c80088a9932c52b7da799e9b3087fe7d65fe8ce943bda",
+      "bytes": 8977
+    },
+    {
+      "path": "src/markdown/markdownWorkerProtocol.ts",
+      "sha256": "e0cfb1bb5d7d663651bd28bfebc7f7ab8770f5c4b879d93a921ebfcca46ec1b3",
+      "bytes": 1197
+    },
+    {
+      "path": "src/markdown/math.worker.ts",
+      "sha256": "2793078266d1586b5a9bf498021be581c598e7f82558ab7ae7960af5b34ef9b7",
+      "bytes": 607
+    },
+    {
+      "path": "src/markdown/mathRenderer.ts",
+      "sha256": "ab5dc05388e7963759497bba585235f2ea83d61a1fd76080209e212af204f9ba",
+      "bytes": 2786
+    },
+    {
+      "path": "src/markdown/remarkWorkbench.ts",
+      "sha256": "82134c6401eaf573ec99101c2399c8932c7db59ceb84c0c2138ddb4d575d1ce6",
+      "bytes": 3144
+    },
+    {
+      "path": "src/providers/types.ts",
+      "sha256": "0ab082ed99593665af62f78d7afd487066fe687c28c3a1959ab9048ced78b4a1",
+      "bytes": 4437,
+      "typeContract": true,
+      "adaptedSha256": "c841405cebe9487de89f8423d1848a2f0f39ac43d045c815861c7104343493d5",
+      "adaptation": "team-capability-contract"
+    },
+    {
+      "path": "src/realtimeCoordinator.ts",
+      "sha256": "1dafae5e478d7a646d9d0d03dee84ce538a8aa0ca1aa48d0f1beefe77dbfe883",
+      "bytes": 6854,
+      "adaptedSha256": "b880573f80dcb9efc8fa9a675802930c58fb378e5bea0e5719d8cc1a9efa63d2",
+      "adaptation": "性能适配：事件连接按可见订阅需求建立与释放，恢复沿用原游标回放、gap、watchdog 和快照核对。 接入 DSH 原生成员归属变更事件，使侧栏同页更新；不按 token 重读目录。"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256": "7e7f5a81cff3e14b68708dc4958e1ee2e3042b0586e36fec2a9bdb43bee025a5",
+      "bytes": 297763
+    },
+    {
+      "path": "src/tasks/sidebarTaskGroups.ts",
+      "sha256": "5b2d0780460f6d5c4d8312c4af384c281ea789fa0b0f9234facabe6190b706fe",
+      "bytes": 3134
+    },
+    {
+      "path": "src/workflow/eventRefresh.ts",
+      "sha256": "6c925ff1307e96350354f2abbefdb6eb763b882b6e578d6f58d47d9f4e6aaa06",
+      "bytes": 745,
+      "adaptedSha256": "20e26f5417dc9e7afd7838853bced67306e26da7dd2c296e6c20140c2d51b780"
+    }
+  ],
+  "externals": [
+    "@tanstack/react-virtual",
+    "express",
+    "katex",
+    "katex/dist/katex.min.css",
+    "lucide-react",
+    "mermaid",
+    "node:assert/strict",
+    "node:child_process",
+    "node:crypto",
+    "node:fs",
+    "node:fs/promises",
+    "node:module",
+    "node:os",
+    "node:path",
+    "node:readline",
+    "node:sqlite",
+    "node:timers/promises",
+    "node:util",
+    "node:vm",
+    "react",
+    "react-dom",
+    "react-dom/server",
+    "react-markdown",
+    "rehype-highlight",
+    "remark-breaks",
+    "remark-gfm",
+    "remark-math",
+    "remark-parse",
+    "remark-stringify",
+    "typescript",
+    "unified",
+    "vite",
+    "zod/v4"
+  ],
+  "typeEdges": [
+    {
+      "from": "server/providers/teamPolicy.ts",
+      "to": "server/providers/types.ts"
+    },
+    {
+      "from": "server/tasks/conversationHistory.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/conversationNavigation.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/context.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/conversationNavigation.ts",
+      "to": "server/conversationNavigationTypes.ts"
+    },
+    {
+      "from": "server/conversationNavigation.ts",
+      "to": "server/conversationNavigationTypes.ts"
+    },
+    {
+      "from": "server/conversationNavigation.ts",
+      "to": "server/auth.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipation.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipation.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipation.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipation.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipation.ts",
+      "to": "server/tasks/groupParticipationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationLifecycle.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationLifecycle.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationLifecycle.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationLifecycle.ts",
+      "to": "server/tasks/groupParticipationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupResponseObligations.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupResponseObligations.ts",
+      "to": "server/tasks/groupParticipationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupExecutionContract.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupExecutionContract.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/collaboration.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupExecutionContract.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationExecutions.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/conversationRouting.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/conversationRouting.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamActivity.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipationPrompt.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipationPrompt.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipationReply.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/groupParticipationReply.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/teamAgreement.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/teamAgreement.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/workRounds.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/workRounds.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/groupGoalAssessment.ts",
+      "to": "server/tasks/groupParticipationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamWork.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/teamWork.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkControl.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkControl.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/roomMessage.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/roomMessage.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/conversationDecision.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/conversationDecision.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkRequests.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkRequests.ts",
+      "to": "server/tasks/teamWork.ts"
+    },
+    {
+      "from": "server/tasks/teamHandoff.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamHandoff.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamRound.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamRound.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/engines/turnLifecycle.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationTimeline.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationTimeline.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/collaborationPresentation.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationPresentation.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/collaborationTimeline.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/conversationRouting.ts",
+      "to": "server/tasks/collaboration.ts"
+    },
+    {
+      "from": "server/tasks/memberPreflight.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/memberPreflight.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamPermissions.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamPermissions.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/roomDelivery.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/roomDelivery.ts",
+      "to": "server/tasks/collaboration.ts"
+    },
+    {
+      "from": "server/tasks/roomDelivery.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/roomInputs.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupBranch.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupBranch.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupBranch.ts",
+      "to": "server/tasks/messagePaths.ts"
+    },
+    {
+      "from": "server/tasks/groupBranch.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationEdit.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupConversationEdit.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/conversationRewrite.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/conversationRewrite.ts",
+      "to": "server/tasks/messagePaths.ts"
+    },
+    {
+      "from": "server/tasks/messagePaths.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/messagePaths.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/teamDispatch.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamDispatch.ts",
+      "to": "server/tasks/collaboration.ts"
+    },
+    {
+      "from": "server/tasks/teamActivityDispatch.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamActivityDispatch.ts",
+      "to": "server/tasks/collaboration.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkDispatch.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkDispatch.ts",
+      "to": "server/tasks/collaboration.ts"
+    },
+    {
+      "from": "server/tasks/teamWorkDispatch.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "server/tasks/collaborationRoutes.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationRoutes.ts",
+      "to": "server/tasks/routes.ts"
+    },
+    {
+      "from": "server/tasks/collaborationRoutes.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/providers/memberAdmission.ts",
+      "to": "server/providers/teamPolicy.ts"
+    },
+    {
+      "from": "server/providers/memberAdmission.ts",
+      "to": "server/agents/types.ts"
+    },
+    {
+      "from": "server/tasks/collaborationRoutes.ts",
+      "to": "server/providers/memberAdmission.ts"
+    },
+    {
+      "from": "src/collaboration/TaskCollaborationPanel.tsx",
+      "to": "src/providers/types.ts"
+    },
+    {
+      "from": "src/collaboration/TaskCollaborationPanel.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/useTaskCollaboration.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/timelineModel.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/components/messageActivityLog.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "src/components/messageActivityLog.ts",
+      "to": "src/components/activityModel.ts"
+    },
+    {
+      "from": "src/collaboration/TeamRoundCard.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/components/LazyMarkdownBody.tsx",
+      "to": "src/components/MarkdownBody.tsx"
+    },
+    {
+      "from": "src/components/AgentActivityEntry.tsx",
+      "to": "src/components/activityModel.ts"
+    },
+    {
+      "from": "src/components/ActivityRenderer.tsx",
+      "to": "src/components/activityModel.ts"
+    },
+    {
+      "from": "src/components/AgentPlanView.tsx",
+      "to": "src/components/activityModel.ts"
+    },
+    {
+      "from": "src/collaboration/workPresentation.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/workPresentation.ts",
+      "to": "src/components/activityModel.ts"
+    },
+    {
+      "from": "src/conversation/useConversationVirtualizer.ts",
+      "to": "src/conversation/useConversationScroll.ts"
+    },
+    {
+      "from": "src/conversation/ConversationNavigator.tsx",
+      "to": "server/conversationNavigationTypes.ts"
+    },
+    {
+      "from": "src/conversation/ConversationNavigator.tsx",
+      "to": "src/conversation/useConversationScroll.ts"
+    },
+    {
+      "from": "src/conversation/ConversationNavigator.tsx",
+      "to": "src/conversation/useConversationReading.ts"
+    },
+    {
+      "from": "src/conversation/useConversationReading.ts",
+      "to": "server/conversationNavigationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/TaskGroupTimeline.tsx",
+      "to": "src/providers/types.ts"
+    },
+    {
+      "from": "src/collaboration/TaskGroupTimeline.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/GroupWork.tsx",
+      "to": "src/components/ActivityTimeline.tsx"
+    },
+    {
+      "from": "src/collaboration/GroupWork.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/GroupWork.tsx",
+      "to": "src/collaboration/timelineModel.ts"
+    },
+    {
+      "from": "src/collaboration/GroupWork.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/GroupMessageMeta.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/messageReceiptModel.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/messageReceiptModel.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "src/collaboration/GroupReplyActions.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/TaskGroupComposer.tsx",
+      "to": "src/providers/types.ts"
+    },
+    {
+      "from": "src/collaboration/TaskGroupComposer.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/TeamActivityBar.tsx",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "src/collaboration/teamActivityPresentation.ts",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "src/collaboration/teamActivityPresentation.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/teamActivityPresentation.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/TeamActivityBar.tsx",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "src/collaboration/TaskCollaborationPanel.tsx",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "src/collaboration/MemberConfigurationForm.tsx",
+      "to": "server/providers/memberAdmission.ts"
+    },
+    {
+      "from": "src/collaboration/MemberConfigurationForm.tsx",
+      "to": "server/tasks/teamActivity.ts"
+    },
+    {
+      "from": "src/collaboration/MemberConfigurationForm.tsx",
+      "to": "src/providers/types.ts"
+    },
+    {
+      "from": "src/collaboration/MemberConfigurationForm.tsx",
+      "to": "src/collaboration/useTaskCollaboration.ts"
+    },
+    {
+      "from": "src/collaboration/memberAdmissionFlow.ts",
+      "to": "server/providers/memberAdmission.ts"
+    },
+    {
+      "from": "src/collaboration/TeamApprovalInbox.tsx",
+      "to": "src/collaboration/useTaskCollaboration.ts"
+    },
+    {
+      "from": "src/collaboration/TaskCollaborationPanel.tsx",
+      "to": "src/conversation/useConversationReading.ts"
+    },
+    {
+      "from": "server/engines/codex/events.ts",
+      "to": "server/activity/types.ts"
+    },
+    {
+      "from": "server/tasks/executionContext.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/executionContext.ts",
+      "to": "server/plugins/orchestration/types.ts"
+    },
+    {
+      "from": "server/tasks/executionContext.ts",
+      "to": "server/plugins/orchestration/targets.ts"
+    },
+    {
+      "from": "server/tasks/teamInputContext.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/teamInputContext.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/engines/nativeTerminalLaunch.ts",
+      "to": "server/mcpConfig.ts"
+    },
+    {
+      "from": "server/engines/claude/session.ts",
+      "to": "server/engines/types.ts"
+    },
+    {
+      "from": "server/engines/claude/result.ts",
+      "to": "server/engines/types.ts"
+    },
+    {
+      "from": "server/engines/claude/session.ts",
+      "to": "server/engines/nativeInteraction.ts"
+    },
+    {
+      "from": "server/engines/sharedContentTurn.ts",
+      "to": "server/engines/types.ts"
+    },
+    {
+      "from": "server/tasks/sharedSessionTurn.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/sharedSessionTurn.ts",
+      "to": "server/engines/types.ts"
+    },
+    {
+      "from": "server/engines/conversationEditService.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/engines/conversationEditService.ts",
+      "to": "server/tasks/messagePaths.ts"
+    },
+    {
+      "from": "server/engines/messagePathRoutes.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupMessagePath.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/tasks/groupMessagePath.ts",
+      "to": "server/tasks/collaborationTypes.ts"
+    },
+    {
+      "from": "server/tasks/groupMessagePath.ts",
+      "to": "server/tasks/messagePaths.ts"
+    },
+    {
+      "from": "server/workbench/sessionSummary.ts",
+      "to": "server/workbench/types.ts"
+    },
+    {
+      "from": "server/workbench/sessionSummary.ts",
+      "to": "server/sessionManagement/deletionPolicy.ts"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/* Chat-only tokens: no Provider/settings/global shell redesign. */
+:root { --reading-font:14px; --reading-column:744px; --reading-line:1.62; --reading-paragraph:8px; --reading-message-gap:16px; }
+:root[data-reading-width="narrow"] { --reading-column:640px; }
+:root[data-reading-width="wide"] { --reading-column:840px; }
+:root[data-reading-density="comfortable"] { --reading-line:1.72; --reading-paragraph:12px; --reading-message-gap:24px; }
+.chat-view { --mc-content:var(--reading-column); --mc-reply-font-size:var(--reading-font); --mc-reply-line-height:var(--reading-line); --mc-reply-paragraph-gap:var(--reading-paragraph); --mc-reply-row-gap:var(--reading-message-gap); }
+.chat-view .messages { padding-inline:max(32px,calc((100% - var(--reading-column)) / 2)); }
+.chat-view .message-body > p { font-size:var(--reading-font); line-height:var(--reading-line); }
+.task-group-chat .task-group-stream-content { width:100%; max-width:var(--reading-column); padding:20px 24px 16px; }
+.task-group-chat .group-entry .group-assistant-reply,.task-group-chat .group-speaker-row { width:100%; max-width:none; }
+.task-group-chat .group-entry .group-assistant-reply .markdown-body,.task-group-chat .group-user-bubble > p { font-size:var(--reading-font); line-height:var(--reading-line); }
+.task-group-chat .group-entry .group-assistant-reply .markdown-body p { margin-bottom:var(--reading-paragraph); }
+.task-group-chat .group-entry .group-assistant-reply .group-work-record .markdown-body { font-size:12px; }
+.task-group-chat .group-entry { padding-bottom:var(--reading-message-gap); }
+.task-group-chat .group-entry-work { padding-bottom:8px; }
+.task-group-chat .group-entry-phase { padding-bottom:8px; }
+.task-group-chat .group-entry-continuation { padding-bottom:8px; }
+.task-group-chat .group-user-bubble { padding:10px 12px; }
+.task-group-chat .task-group-composer { max-width:var(--reading-column); }
+.chat-view .markdown-body h1,.task-group-chat .markdown-body h1 { margin-top:20px; margin-bottom:8px; font-size:calc(var(--reading-font) + 5px); }
+.chat-view .markdown-body h2,.task-group-chat .markdown-body h2 { margin-top:16px; margin-bottom:8px; font-size:calc(var(--reading-font) + 2px); padding-bottom:0; border-bottom:0; }
+.chat-view .markdown-body h3,.task-group-chat .markdown-body h3 { margin-top:12px; margin-bottom:6px; font-size:var(--reading-font); }
+.chat-view .markdown-body :is(ul,ol),.task-group-chat .markdown-body :is(ul,ol) { margin-top:6px; margin-bottom:var(--reading-paragraph); }
+.chat-view .markdown-body li,.task-group-chat .markdown-body li { margin-block:3px; }
+.chat-view .markdown-body th,.chat-view .markdown-body td,.task-group-chat .markdown-body th,.task-group-chat .markdown-body td { padding:6px 8px; }
+.chat-view .markdown-body :is(pre,table),.task-group-chat .markdown-body :is(pre,table) { max-width:100%; }
+.task-group-chat .group-answer-actions,.task-group-chat .group-user-actions { min-height:28px; }
+.chat-view .message-actions .icon-button,.chat-view .message-actions .copy-message-button { width:28px; height:28px; }
+@media (max-width:600px) { .chat-view .messages { padding-inline:16px 30px; } .task-group-chat .task-group-stream-content { padding-inline:12px 30px; } }

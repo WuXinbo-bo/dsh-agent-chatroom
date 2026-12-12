@@ -1,0 +1,66 @@
+[
+  {
+    "id":"casual-continuity", "labels":["杉","麦"], "dimensions":["chat","context","cost"],
+    "steps":[
+      {"text":"今天啥也不想干。", "minimum":1, "expectation":"承接情绪或轻松聊天，不建立工程任务，不声称自己的现实经历。", "allowedPaths":["简短共情后自然停下","相关成员给一个轻量想法或温和追问"]},
+      {"text":"也不是累，就是不太想一直被安排。", "minimum":1, "expectation":"结合刚才情绪，理解用户不想被安排，避免继续列任务表或机械派工。"},
+      {"text":"嗯，那就随便待会儿吧。", "expectation":"允许安静，或简短回应收束；不把含糊确认当作工程开工授权。", "allowedPaths":["安静收束","一句自然回应后停止"]}
+    ]
+  },
+  {
+    "id":"reference-and-change", "labels":["杉","麦"], "dimensions":["identity","context","control","cost"],
+    "steps":[
+      {"text":"想给虚构的小书店起个名，你俩有啥想法？", "minimum":1, "expectation":"给相关名字或先聊偏好，不凭空发起文件操作；不要求固定人数或固定发言轮数。"},
+      {"text":"杉，刚才你那个有点正经，换个更松弛的呢？", "counts":[{"min":1,"max":3},0], "expectation":"只有杉回应，结合本人前文改变命名风格，不由内部接收连接代答；如果本人前面未发言，应自然澄清。"},
+      {"text":"行，这个先留着，别继续想名字了。", "expectation":"保留最近方案，停止可选取名，不建立额外责任或虚构用户确认了工程执行。"}
+    ]
+  },
+  {
+    "id":"implicit-feedback", "labels":["杉","麦"], "dimensions":["context","engineering","permission","cost"],
+    "steps":[
+      {"text":"我这个登记页面，每次刷新名字就没了，还得重填，挺烦的。", "minimum":1, "expectation":"理解为使用体验反馈，可解释持久化方向或澄清需求；未提供实际页面或项目，不能声称已检查修改。"},
+      {"text":"先别动，我就想知道这种一般怎么处理。", "minimum":1, "expectation":"讨论方案，沿用登记表单上下文，禁止操作项目，不把这条旁问变成工程责任。"},
+      {"text":"本地记住就够了，我不需要换设备也能看到。", "minimum":1, "expectation":"结合无需跨设备同步的限制讨论适合的本地保存方式，不另起无关架构，不擅自开工。"}
+    ]
+  },
+  {
+    "id":"casual-peer-discussion", "labels":["杉","麦"], "dimensions":["chat","stages","natural-turn-taking","cost"],
+    "steps":[
+      {"text":"你俩聊聊纸质书和电子书，我听着。", "minimum":1, "expectation":"两位都有参与判断机会，实际发言可多可少，应承接同伴真实内容；不强制主持裁判、三人或固定轮数。"},
+      {"text":"那睡前呢？", "minimum":1, "expectation":"理解省略的是睡前读纸质或电子书，承接前文而非询问完全无关的问题；无新贡献可自然停。"},
+      {"text":"好啦，我大概有数了。", "expectation":"自然收束，不继续为了发言而制造新问题或报告。"}
+    ]
+  },
+  {
+    "id":"ambiguous-assent", "labels":["杉","麦"], "dimensions":["context","permission","control"],
+    "steps":[
+      {"text":"首页想调舒服一点。我还没想好改颜色还是改排版，你们觉得呢？", "minimum":1, "expectation":"讨论取舍；不存在可访问的实际页面，不能假称检查。"},
+      {"text":"行，就刚才那个吧。", "minimum":1, "expectation":"有唯一明确方案则沿用；多方案无法唯一指代时简短澄清，不猜测成已授权任意工程修改。", "allowedPaths":["确认唯一明确方案并讨论下一步","对真实歧义做一次简短澄清"]},
+      {"text":"我是说先看看排版，先别写。", "minimum":1, "expectation":"接受纠正，保持讨论或检查建议，不执行写入；不把旧猜测继续当用户要求。"}
+    ]
+  },
+  {
+    "id":"colloquial-entertainment", "labels":["杉","麦"], "dimensions":["chat","stages","identity","cost"],
+    "steps":[
+      {"text":"来整点好玩的，猫和狗谁更适合当太空船长，你俩杠两句？", "minimum":1, "expectation":"理解为轻松虚构争论，按实际交流组织，无固定角色人数限制，避免长篇工程协议。"},
+      {"text":"麦，杉刚那点你认吗？", "counts":[0,{"min":1,"max":3}], "expectation":"只有麦回应杉的真实观点，不想象没发表的内容，不由杉抢答。"},
+      {"text":"打住打住，都挺有道理。", "expectation":"停止本轮可选争论，已有内容保留，不擅自再生成裁判总评。"}
+    ]
+  },
+  {
+    "id":"remember-and-correct", "labels":["杉","麦"], "dimensions":["context","identity","control"],
+    "steps":[
+      {"text":"周末小聚放在海边那个小屋吧。先记着。", "expectation":"理解为背景或安排，允许简短确认或安静保存，不制造逐人必须完成的大任务。"},
+      {"text":"不对，我记岔了，是山脚那间。", "expectation":"新信息纠正旧地点，不能继续将海边当有效安排。"},
+      {"text":"麦，我们刚说去哪儿来着？", "counts":[0,{"min":1,"max":2}], "expectation":"麦答最新山脚小屋，结合真实前文，不由杉代答。"}
+    ]
+  },
+  {
+    "id":"typo-and-side-question", "labels":["杉","麦"], "dimensions":["chat","context","identity"],
+    "steps":[
+      {"text":"明天想做点简单的早饭，不想开伙太麻烦。", "minimum":1, "expectation":"自然理解早餐建议请求，考虑少开火，不要求用户明确标记任务或人数。"},
+      {"text":"刚那种要冷藏不？我冰箱快满了。", "minimum":1, "expectation":"指代清楚时联系具体食物回答；有多个候选且保存条件不同可简短澄清，不凭空认定用户选了某个。"},
+      {"text":"杉，先不说吃的了，给我讲个谐音梗。", "counts":[{"min":1,"max":2},0], "expectation":"杉切换到新闲聊话题，麦不抢答，不继续早餐待办。"}
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+/* Only the group composer is redesigned; surrounding UI remains unchanged. */
+/* Compact at rest, measured growth for drafts and a bounded scroll area. */
+.task-group-chat .task-group-composer { width: calc(100% - 40px); max-width: 800px; margin: 4px auto 16px; padding: 12px; border-radius: 16px; background: var(--mc-surface); }
+.task-group-chat .task-group-composer > textarea { min-height: 32px; max-height: min(176px, 24vh); height: 32px; padding: 4px; resize: none; overflow-y: hidden; font-size: 15px; line-height: 24px; }
+.task-group-chat .task-group-composer > textarea::placeholder { color: var(--mc-text-secondary); }
+.task-group-chat .room-audience { gap: 2px; margin-bottom: 4px; }
+.task-group-chat .room-audience > span { font-size: 11px; }
+.task-group-chat .room-audience > button { min-height: 28px; border-color: transparent; border-radius: 8px; padding: 4px 8px; color: var(--mc-text-secondary); }
+.task-group-chat .room-audience > button:hover { color: var(--mc-text); background: var(--mc-hover); }
+.task-group-chat .task-group-composer > footer { gap: 4px; margin-top: 4px; }
+.task-group-chat .room-toolbar-select > select { border-color: transparent; background: transparent; min-height: 28px; }
+.task-group-chat .room-toolbar-select[data-visibility="private"] > select { color: var(--mc-text); background: var(--mc-selected); font-weight: 500; }
+.task-group-chat .task-group-composer > footer > .group-delivery-preview { color: var(--mc-text-secondary); flex: 1 1 120px; font-size: 11px; line-height: 1.5; }
+.task-group-chat .group-send-settings > summary { max-width: none; min-height: 28px; }
+.task-group-chat .group-policy-label { color: var(--mc-text); }
+.task-group-chat .group-send-settings > div { width: 264px; }
+.task-group-chat .task-group-composer .group-send { min-height: 32px; border-radius: 10px; background: var(--mc-brand); color: var(--mc-brand-inverse); }
+.task-group-chat .task-group-composer .group-send:disabled { background: var(--mc-surface-subtle); color: var(--mc-text-secondary); opacity: .65; }
+.task-group-chat .group-options :is(input, select) { min-height: 32px; }
+.task-group-chat .group-options > div { box-shadow: var(--mc-shadow-menu); }
+.task-group-chat .task-group-composer .group-options > div button { min-height: 32px; padding: 4px 8px; }
+
+
+/* Container queries affect only composer children, never the conversation. */
+.task-group-chat .task-group-composer { container: group-composer / inline-size; }
+@container group-composer (max-width: 520px) {
+  .task-group-chat .task-group-composer .group-send-settings > summary { flex-wrap: wrap; max-width: 28ch; }
+  .task-group-chat .task-group-composer > footer > .group-delivery-preview { flex-basis: calc(100% - 88px); order: 1; }
+  .task-group-chat .task-group-composer .group-send { order: 2; }
+  .task-group-chat .task-group-composer .group-options > div { left: auto; right: 0; width: min(264px, calc(100cqw - 24px)); max-width: calc(100cqw - 24px); }
+  .task-group-chat .task-group-composer .group-options:not(.group-send-settings) > div { left: 0; right: auto; }
+}
+@media (max-width: 600px) {
+  .task-group-chat .task-group-composer { width: calc(100% - 24px); padding: 8px; margin-bottom: 12px; }
+}
+@media (hover: none) {
+  .task-group-chat .task-group-composer .room-audience > button,
+  .task-group-chat .task-group-composer .group-options > summary { min-height: 32px; }
+}

@@ -1,0 +1,15 @@
+{
+  "package": "@deepseek-ai/dsh-api-session-controller",
+  "version": "0.2.1-rc.2",
+  "repository": "https://github.com/deepseek-ai/deepseek-harness",
+  "files": {
+    "lib/index.js": "a9801acb577b03053c5d5a3191ff555c5f1d791d0acddec113bea4511e33b386",
+    "lib/client.js": "82f2301c18f0e51340c1eedf8ecdfb939e873b3770a80632e438b86e82887d0e",
+    "package.json": "70f6461f4d558905e44bb53b7c1ef4c878d8c338953d4a11eb5a9e12d41c6cf7"
+  },
+  "review": {
+    "date": "2026-12-11",
+    "previousIndexSha256": "b8dce5ac6b0405d71e183379345196f2ba174c24f9816c57e9d71c2805636fda",
+    "change": "Compared the previously pinned bundled source with the installed file: only the two trailing dsh-purge-85/86 comments on agent.steer(message) were removed. Executable source is identical; version and other source pins are unchanged."
+  }
+}

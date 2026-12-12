@@ -1,0 +1,10 @@
+{
+  "package": "@deepseek-ai/dsh-client-ui-workspace",
+  "version": "0.2.1-rc.2",
+  "repository": "https://github.com/deepseek-ai/deepseek-harness",
+  "files": {
+    "lib/index.js": "e6cdc4b725585354102a5c4598c9d8c79d6abac62d7979c09919821716370438",
+    "lib/client.js": "52765aacb6c7f96327da5d8709d8cbb30dd2957d4744a42da04c18e07fe264e5",
+    "package.json": "ca68f8957654d510c614c5ada6303c006f4071f53278f540afb682cb035b5a62"
+  }
+}
