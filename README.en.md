@@ -146,11 +146,11 @@ npm run check
 
 When reporting an issue, include your DSH version, operating system, reproduction steps, and a redacted error. See the [v0.1.0 release notes](docs/release/v0.1.0.md) for scope and known limits.
 
-## Source and licenses
+## Licenses
 
-The chat extension adapts Meta-Code group-chat code and UI under Apache-2.0. The session companion adapts DSH components under MIT. See the source and license records:
+This repository contains two independently installable DSH extensions:
 
-- [Chat plugin license](extensions/dsh-multichat/LICENSE)
-- [Meta-Code source and modifications](extensions/dsh-multichat/METACODE-MODIFICATIONS.md)
-- [Companion license](extensions/dsh-session-presence/LICENSE)
-- [Companion notice](extensions/dsh-session-presence/NOTICE)
+- The group-chat extension is licensed under Apache-2.0. See the [license](extensions/dsh-multichat/LICENSE).
+- The session companion extension is licensed under MIT. See the [license](extensions/dsh-session-presence/LICENSE).
+
+License and copyright notices are included with the respective extension packages.

@@ -148,11 +148,11 @@ npm run check
 
 提交问题时，请附上 DSH 版本、操作系统、复现步骤和脱敏后的错误信息。发布范围与已知限制见 [v0.1.0 发布说明](docs/release/v0.1.0.md)。
 
-## 来源与许可
+## 许可
 
-群聊插件改编自 Meta-Code 群聊代码与界面，采用 Apache-2.0；会话伴随扩展改编自 DSH 组件，采用 MIT。来源、固定提交和修改记录见：
+本项目包含两个可独立安装的 DSH 扩展：
 
-- [群聊插件许可](extensions/dsh-multichat/LICENSE)
-- [Meta-Code 来源与修改记录](extensions/dsh-multichat/METACODE-MODIFICATIONS.md)
-- [伴随扩展许可](extensions/dsh-session-presence/LICENSE)
-- [伴随扩展来源说明](extensions/dsh-session-presence/NOTICE)
+- 群聊扩展采用 Apache-2.0，见 [许可证](extensions/dsh-multichat/LICENSE)。
+- 会话伴随扩展采用 MIT，见 [许可证](extensions/dsh-session-presence/LICENSE)。
+
+发布包中的许可证和版权说明随扩展一并提供。
