@@ -1,88 +1,158 @@
-<p align="center"><img src="extensions/dsh-multichat/icon.svg" width="56" height="56" alt=""></p>
-<h1 align="center">DSH 智能体聊天室</h1>
-<p align="center">在 DeepSeek Harness 里和多位 AI 成员聊天，点名请谁回答，也可以把工作分给不同成员。</p>
 <p align="center">
-  <a href="#功能简介">功能简介</a> ·
-  <a href="#安装方式"><strong>安装方式</strong></a> ·
-  <a href="#功能详细介绍">详细功能</a> ·
-  <a href="docs/release/v0.1.0.md">发布说明</a> ·
+  <img src="extensions/dsh-multichat/icon.svg" width="72" height="72" alt="DSH 智能体聊天室图标">
+</p>
+
+<h1 align="center">DSH 智能体聊天室</h1>
+
+<p align="center">
+  在 DeepSeek Harness 里，把多个 AI 成员放进同一个自然群聊。<br>
+  可以闲聊、点名追问，也可以让成员并行分工并继续接力。
+</p>
+
+<p align="center">
+  <a href="https://github.com/WuXinbo-bo/dsh-agent-chatroom/stargazers"><img src="https://img.shields.io/github/stars/WuXinbo-bo/dsh-agent-chatroom?style=flat-square&logo=github" alt="GitHub stars"></a>
+  <a href="https://github.com/WuXinbo-bo/dsh-agent-chatroom/releases"><img src="https://img.shields.io/github/v/release/WuXinbo-bo/dsh-agent-chatroom?display_name=tag&style=flat-square" alt="Latest release"></a>
+  <a href="https://github.com/WuXinbo-bo/dsh-agent-chatroom/blob/main/extensions/dsh-multichat/LICENSE"><img src="https://img.shields.io/badge/chat%20plugin-Apache--2.0-2ea44f?style=flat-square" alt="Chat plugin license"></a>
+  <a href="https://github.com/WuXinbo-bo/dsh-agent-chatroom/blob/main/extensions/dsh-session-presence/LICENSE"><img src="https://img.shields.io/badge/companion-MIT-2ea44f?style=flat-square" alt="Companion license"></a>
+</p>
+
+<p align="center">
+  <a href="#为什么是群聊">为什么是群聊</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#怎么使用">怎么使用</a> ·
+  <a href="#安装包">安装包</a> ·
   <a href="README.en.md">English</a>
 </p>
-<p align="center"><sub>v0.1.0 公开预览候选 · 已验证 DSH Web 0.2.1-rc.2（macOS）</sub></p>
 
-## 群聊示例
+> 公开预览 `v0.1.0` · 已在 macOS 的 DSH Web `0.2.1-rc.2` 上验证
 
-![DSH 实机群聊中，叶和芽收到同一条问候后分别回复](docs/release/assets/group-chat-preview.webp)
+## 为什么是群聊
 
-上图来自 DeepSeek Harness 里的验收群。添加两位成员后，可以直接说「叶、芽，你们各用一句话打个招呼」，也可以叫其中一位继续聊。
+普通多模型页面通常只是把几个答案排在一起。这个插件把每位成员当成 DSH 里的独立会话：成员有自己的角色、模型、权限和历史，群聊负责理解上下文、决定谁参与，并把结果留在同一条对话里。
 
-## 功能简介
+![DSH 智能体聊天室：两位成员在同一个群里分别回复](docs/release/assets/group-chat-preview.webp)
 
-| 功能 | 在群里怎么用 |
+## 功能一览
+
+| 能力 | 体验 |
 | --- | --- |
-| 自然聊天与点名 | 直接发消息让成员判断是否接话，也可以叫名字或用 `@` 指定谁来回。 |
-| 并行分工与接续 | 几位成员可以同时处理独立任务，后续成员可以参考已完成的结果继续。 |
-| 独立成员会话 | 在 DSH 侧栏展开群成员，打开某位成员的原生对话或工作记录，再返回群聊。 |
-| 成员配置与预设 | 分别设置角色、模型、思考强度、权限和头像，把常用配置保存为预设。 |
-| 流式回复与停止 | 边生成边看回复，也可以从发送区停止正在运行的群任务。 |
+| 自然群聊 | 直接对群里说话，成员根据上下文判断是否接话，不需要先填写固定场景。 |
+| 点名与 `@` | 叫成员名字或使用 `@`，让指定成员回答、追问或继续上一轮。 |
+| 并行分工 | “叶看入口，芽查实现”这类任务可以分别推进，完成后再继续综合。 |
+| 原生会话树 | 群聊作为普通 DSH 对话出现在侧栏；展开群聊即可看到成员的原生会话。 |
+| 成员配置与预设 | 为成员设置角色、模型、思考强度、权限和头像，常用配置可以保存为预设。 |
+| 流式回复与停止 | 回复逐步显示；任务运行时可以直接停止，避免无休止重试。 |
 
-## 安装方式
+## 快速开始
 
-已验证环境为 macOS 上的 DSH Web `0.2.1-rc.2`。安装需要同一版本的会话伴随扩展和群聊插件。
+### 1. 安装两个插件
 
-### 快捷安装
+在 DSH 中打开「插件 → 添加插件」，使用同一个版本的安装包，按下面顺序安装并启用：
 
-有 Release 附件后，把发布页链接贴进下面这段话，再发给具有插件管理能力的 DSH 对话。
+1. `dsh-session-presence`：让群聊和成员会话正确进入 DSH 原生侧栏。
+2. `dsh-multichat`：提供群聊、成员配置、调度与协作界面。
+
+安装完成后，等正在运行的任务结束，再重载 DSH Host。
+
+### 2. 创建第一个群聊
+
+新建一个 DSH 对话，选择项目，点击「变成群聊」，添加两位成员，然后发送：
+
+```text
+叶、芽，先各用一句话介绍一下自己。
+```
+
+侧栏中的群名可以直接打开群聊；点击群名下方的「N 位成员」可以展开成员会话。
+
+### 3. 快捷安装
+
+有 GitHub Release 后，把发布页链接贴给一个具备插件管理能力的 DSH 对话：
 
 ```text
 请按这个 GitHub Release 页面的说明安装 DSH 智能体聊天室。
 Release 页面：〈粘贴发布页链接〉
 先核对我当前使用的 DSH 版本，再下载同一版本的两个安装包。
-请先安装并启用会话伴随扩展，再安装并启用群聊插件，保留现有会话和群聊数据。
-如果当前对话无法管理插件，请告诉我怎样在插件管理器里操作。
+先安装并启用 dsh-session-presence，再安装并启用 dsh-multichat，保留现有会话和群聊数据。
+如果当前对话无法管理插件，请告诉我插件管理器中的具体操作步骤。
 ```
 
-公开预览发布前，可以用下方的本地包或源码方式安装。
+## 怎么使用
 
-### 本地安装包
+### 日常聊天
 
-在 DSH 打开「插件 → 添加插件」，输入 `.tgz` 文件在 Host 机器上的绝对路径，按以下顺序安装并启用。等运行中的任务结束后重载 Host。
+```text
+我最近想把工作台的首页做得更清楚，你们怎么看？
+```
 
-| 顺序 | v0.1.0 候选安装包 | 用途 |
-| --- | --- | --- |
-| 1 | `dsh-session-presence-0.1.0.tgz` | 保留空白群入口，在原生侧栏显示成员会话。 |
-| 2 | `dsh-multichat-0.1.0.tgz` | 创建群聊、配置成员、发送消息和协作。 |
+成员会根据当前话题自主参与。需要谁继续时，直接点名即可：
 
-新建一个 DSH 对话，选定项目，点「变成群聊」，添加成员后即可发送第一条消息。[安装、升级与停用说明](docs/multichat-installation.md)
+```text
+芽，你接着说说最容易被忽略的地方。
+```
 
-### 源码构建
+### 并行分工
 
-使用 Node.js 24，从仓库根目录安装构建依赖和固定版本的 DSH 依赖，再生成两个安装包。按上面的顺序通过插件管理器安装。[构建、打包与检查命令](docs/multichat-installation.md#构建)
+```text
+叶看一下这个功能应该放在哪个入口，芽查查项目里有没有可以复用的实现。
+先各自给结论，暂时不要改代码。
+```
 
-## 功能详细介绍
+成员拥有独立会话和工具权限，能分别完成工作；后续消息可以引用已经公开的群聊结果继续推进。
 
-### 群聊与成员会话
+### 工程协作
 
-侧栏点击群名直接打开群聊。点群名下方的「N 位成员」展开成员会话，点成员即可查看原生记录。多个群可以放在同一个工作区，成员放回各自所属的群。
+当成员需要检查项目、联网调查或修改工程时，仍然使用 DSH 原生的工具、权限和审批链路。群聊负责组织交流，不会绕过宿主的执行门禁。
 
-<img src="docs/release/assets/member-sessions.webp" width="263" alt="DSH 原生侧栏展开了一个群聊，显示叶和芽的原生会话">
+## 截图
 
-### 从聊天到任务协作
+<table>
+  <tr>
+    <td><img src="docs/release/assets/group-chat-preview.webp" alt="群聊中的成员回复"></td>
+    <td><img src="docs/release/assets/member-sessions.webp" alt="DSH 侧栏中的成员会话"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>自然群聊与成员回复</sub></td>
+    <td align="center"><sub>群聊下展开成员原生会话</sub></td>
+  </tr>
+</table>
 
-假设群里有叶和芽，可以先发这条消息，让两位分头看同一个问题。
+## 安装包
 
-> 我想给这个小工具加个导出功能。叶，你看看入口放哪儿顺手。芽，帮我查查有没有能复用的实现，先别改代码。
+| 文件 | 作用 |
+| --- | --- |
+| `dsh-session-presence-0.1.0.tgz` | 原生群入口、工作区归属和侧栏成员树。 |
+| `dsh-multichat-0.1.0.tgz` | 群聊界面、成员配置、自然调度与协作执行。 |
+| `SHA256SUMS` | 发布包的 SHA-256 校验值。 |
 
-等两位回复后，你可以点名追问，把芽的实际发现带到下一步。
+下载 Release 后可以先校验：
 
-> 叶，结合芽刚才找到的实现，你还会把入口放在原来的位置吗？
+```sh
+shasum -a 256 -c SHA256SUMS
+```
 
-### 成员、模型与权限
+完整的安装、升级、停用和源码构建说明见 [安装与构建指南](docs/multichat-installation.md)。
 
-每位成员有自己的角色、模型、思考强度和权限。常用配置可以存为预设，供其他群复用。联网取决于成员可用的工具，工程操作沿用 DSH 权限和审批。多位成员参与时可能产生多次模型调用。
+## 兼容性与边界
+
+- 当前公开预览验证环境：macOS、DSH Web `0.2.1-rc.2`。
+- 成员使用的模型、联网工具和工程权限由 DSH 成员配置决定。
+- 多位成员参与同一条消息时，可能产生多次模型调用并消耗对应额度。
+- 其他 DSH 版本和平台仍需要单独验证。
 
 ## 开发与反馈
 
-反馈时请附上 DSH 版本、操作系统、复现步骤和脱敏后的报错。兼容范围、安装包校验和当前限制见发布说明。[v0.1.0 发布说明](docs/release/v0.1.0.md)
+```sh
+npm ci
+npm run check
+```
 
-群聊插件迁入并改编了 Meta-Code 的群聊代码和界面。会话伴随扩展改编了 DSH 的会话控制器和工作区组件。[Meta-Code 许可](extensions/dsh-multichat/LICENSE) · [来源与修改记录](extensions/dsh-multichat/METACODE-MODIFICATIONS.md) · [伴随扩展许可](extensions/dsh-session-presence/LICENSE) · [伴随扩展来源](extensions/dsh-session-presence/NOTICE)
+提交问题时，请附上 DSH 版本、操作系统、复现步骤和脱敏后的错误信息。发布范围与已知限制见 [v0.1.0 发布说明](docs/release/v0.1.0.md)。
+
+## 来源与许可
+
+群聊插件改编自 Meta-Code 群聊代码与界面，采用 Apache-2.0；会话伴随扩展改编自 DSH 组件，采用 MIT。来源、固定提交和修改记录见：
+
+- [群聊插件许可](extensions/dsh-multichat/LICENSE)
+- [Meta-Code 来源与修改记录](extensions/dsh-multichat/METACODE-MODIFICATIONS.md)
+- [伴随扩展许可](extensions/dsh-session-presence/LICENSE)
+- [伴随扩展来源说明](extensions/dsh-session-presence/NOTICE)
