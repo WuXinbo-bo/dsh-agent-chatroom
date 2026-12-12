@@ -36,10 +36,12 @@ This is more than a page that places several model answers next to each other. E
 
 | Capability | What it feels like |
 | --- | --- |
-| Natural group chat | Talk to the group directly. Members decide when to join without a fixed scenario form. |
-| Names and `@mentions` | Call a member by name or use `@` to ask for a specific reply or follow-up. |
-| Parallel work | Give separate members separate tasks, then continue from the results. |
-| Native session tree | The group is a normal DSH conversation. Expand it in the sidebar to open member sessions. |
+| Natural group chat | Talk to the group directly. Members decide who should join from the context instead of a fixed scenario form. |
+| Ongoing discussion | Each round carries the conversation forward, so members can follow up, add context, correct details, and bring a thread to a close. |
+| Autonomous participation | Members choose whether to contribute, add a useful detail, or stay quiet when another reply is enough. |
+| Names and `@mentions` | Call a member by name or use `@` for a specific reply, follow-up, or continuation. |
+| Multi-member collaboration | Ask members to analyze, inspect, or execute different parts of a task, then continue from their results in the same group. |
+| Native DSH sessions | The group is a normal DSH conversation, while each member keeps a native session and its history. |
 | Member presets | Configure a role, model, reasoning effort, permissions, and avatar; save reusable presets. |
 | Streaming and stop | Watch replies arrive progressively and stop a running group task from the composer. |
 
