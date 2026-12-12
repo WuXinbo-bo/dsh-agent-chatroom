@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="extensions/dsh-multichat/icon.svg" width="72" height="72" alt="DSH Agent Chatroom icon">
+  <img src="extensions/dsh-multichat/icon.svg" width="72" height="72" alt="DSH Agent Group Chat icon">
 </p>
 
-<h1 align="center">DSH Agent Chatroom</h1>
+<h1 align="center">DSH Agent Group Chat</h1>
 
 <p align="center">
   Put several AI members in one natural conversation inside DeepSeek Harness.<br>
@@ -69,7 +69,7 @@ Click the group name to open the chat. Click the `N members` row underneath it t
 When a GitHub Release is available, send its link to a DSH conversation that can manage plugins:
 
 ```text
-Please install DSH Agent Chatroom using this GitHub Release:
+Please install DSH Agent Group Chat using this GitHub Release:
 <paste the release link here>
 Check my DSH version and download the two matching archives. Install and enable
 dsh-session-presence first, then dsh-multichat. Keep existing conversations and

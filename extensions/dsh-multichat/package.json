@@ -1,7 +1,7 @@
 {
   "name": "dsh-multichat",
   "version": "0.1.0",
-  "description": "DSH Agent Chatroom for DeepSeek Harness, with native member sessions and task sharing",
+  "description": "DSH Agent Group Chat for DeepSeek Harness, with native member sessions and task sharing",
   "license": "Apache-2.0",
   "type": "module",
   "main": "dist/index.js",

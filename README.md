@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="extensions/dsh-multichat/icon.svg" width="72" height="72" alt="DSH 智能体聊天室图标">
+  <img src="extensions/dsh-multichat/icon.svg" width="72" height="72" alt="DSH 智能体群聊图标">
 </p>
 
-<h1 align="center">DSH 智能体聊天室</h1>
+<h1 align="center">DSH 智能体群聊</h1>
 
 <p align="center">
   在 DeepSeek Harness 里，把多个 AI 成员放进同一个自然群聊。<br>
@@ -30,7 +30,7 @@
 
 普通多模型页面通常只是把几个答案排在一起。这个插件把每位成员当成 DSH 里的独立会话：成员有自己的角色、模型、权限和历史，群聊负责理解上下文、决定谁参与，并把结果留在同一条对话里。
 
-![DSH 智能体聊天室：两位成员在同一个群里分别回复](docs/release/assets/group-chat-preview.webp)
+![DSH 智能体群聊：两位成员在同一个群里分别回复](docs/release/assets/group-chat-preview.webp)
 
 ## 功能一览
 
@@ -69,7 +69,7 @@
 有 GitHub Release 后，把发布页链接贴给一个具备插件管理能力的 DSH 对话：
 
 ```text
-请按这个 GitHub Release 页面的说明安装 DSH 智能体聊天室。
+请按这个 GitHub Release 页面的说明安装 DSH 智能体群聊。
 Release 页面：〈粘贴发布页链接〉
 先核对我当前使用的 DSH 版本，再下载同一版本的两个安装包。
 先安装并启用 dsh-session-presence，再安装并启用 dsh-multichat，保留现有会话和群聊数据。
